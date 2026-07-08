@@ -1,0 +1,192 @@
+[
+  {
+    "id": "SVC-001",
+    "name": "Government Digital Transformation Model",
+    "category": "SaaS Financial Model",
+    "industry": "Government",
+    "price": "₹39,999",
+    "currency": "INR",
+    "description": "End-to-end financial and operational model for government digital transformation projects including cloud migration costing, data governance ROI framework, stakeholder reporting templates, and ministry-level implementation roadmaps.",
+    "outcomes": [
+      "Ministry-level cloud migration cost projections",
+      "Data governance ROI quantification",
+      "Stakeholder presentation templates",
+      "Implementation timeline modelling"
+    ],
+    "engagementType": "Self-serve + Advisory",
+    "deliveryTimeline": "Immediate download + 2-week onboarding",
+    "targetBuyer": "Government secretaries, ministry advisory teams, government tech consultants",
+    "linkedOpportunity": "OPP-001"
+  },
+  {
+    "id": "SVC-002",
+    "name": "AI Governance Strategy Pack",
+    "category": "Boardroom Advisory Sprint",
+    "industry": "Technology",
+    "price": "₹1,49,999",
+    "currency": "INR",
+    "description": "Comprehensive AI governance advisory engagement covering AI Ethics Board establishment, algorithmic audit framework design, NITI Aayog compliance mapping, AI risk classification system, and board-ready governance presentation.",
+    "outcomes": [
+      "AI Ethics Board charter and governance structure",
+      "Quarterly algorithmic audit framework",
+      "NITI Aayog compliance readiness report",
+      "Board-ready AI risk communication deck"
+    ],
+    "engagementType": "Advisory Sprint (6 weeks)",
+    "deliveryTimeline": "6-week intensive engagement",
+    "targetBuyer": "Chief AI Officers, CTOs, Board Risk Committees",
+    "linkedOpportunity": "OPP-002"
+  },
+  {
+    "id": "SVC-003",
+    "name": "Preschool Financial Model",
+    "category": "SaaS Financial Model",
+    "industry": "Education",
+    "price": "₹24,999",
+    "currency": "INR",
+    "description": "End-to-end financial model for preschool operators including unit economics, capacity planning, regulatory cost mapping, franchise structuring, and investor-ready projections. Aligned to MoE licence application requirements.",
+    "outcomes": [
+      "MoE licence-ready financial projections",
+      "Unit economics and capacity planning model",
+      "Franchise structuring and royalty framework",
+      "Investor presentation deck"
+    ],
+    "engagementType": "Self-serve",
+    "deliveryTimeline": "Immediate download",
+    "targetBuyer": "Preschool operators, education entrepreneurs, franchise owners",
+    "linkedOpportunity": "OPP-003"
+  },
+  {
+    "id": "SVC-004",
+    "name": "Healthcare Financial Model",
+    "category": "SaaS Financial Model",
+    "industry": "Healthcare",
+    "price": "₹27,999",
+    "currency": "INR",
+    "description": "Comprehensive hospital and clinic financial model covering NABH compliance costing, digital infrastructure capex planning, government scheme revenue modelling, patient volume projections, and healthcare PE investor reporting.",
+    "outcomes": [
+      "NABH compliance cost estimation",
+      "Digital transformation capex plan",
+      "Government scheme revenue projections",
+      "Healthcare PE investor reporting pack"
+    ],
+    "engagementType": "Self-serve + Advisory",
+    "deliveryTimeline": "Immediate download + 1-week onboarding",
+    "targetBuyer": "Hospital CFOs, healthcare PE firms, clinic operators",
+    "linkedOpportunity": "OPP-004"
+  },
+  {
+    "id": "SVC-005",
+    "name": "Cyber Risk Advisory Sprint",
+    "category": "Boardroom Advisory Sprint",
+    "industry": "BFSI",
+    "price": "₹1,99,999",
+    "currency": "INR",
+    "description": "Intensive 8-week cyber compliance transformation engagement covering BFSI gap analysis, SOC design and vendor selection, ISO 27001 roadmap, RBI/CERT-In attestation preparation, and board cyber risk communication framework.",
+    "outcomes": [
+      "RBI/CERT-In compliance gap analysis report",
+      "SOC design blueprint and vendor shortlist",
+      "ISO 27001 implementation roadmap",
+      "Board cyber risk presentation deck"
+    ],
+    "engagementType": "Advisory Sprint (8 weeks)",
+    "deliveryTimeline": "8-week intensive engagement",
+    "targetBuyer": "CISOs, CROs, Board Risk Committees of BFSI institutions",
+    "linkedOpportunity": "OPP-005"
+  },
+  {
+    "id": "SVC-006",
+    "name": "Energy Financial Model",
+    "category": "SaaS Financial Model",
+    "industry": "Energy",
+    "price": "₹34,999",
+    "currency": "INR",
+    "description": "Solar, wind, and green hydrogen project finance model with MNRE incentive calculators, ESG transition ROI analysis, debt-equity structuring templates, and lender-ready investment presentations.",
+    "outcomes": [
+      "MNRE incentive eligibility and calculation model",
+      "Renewable project finance model (solar/wind/hydrogen)",
+      "ESG transition ROI analysis",
+      "Lender-ready investment presentation"
+    ],
+    "engagementType": "Self-serve + Advisory",
+    "deliveryTimeline": "Immediate download + 2-week onboarding",
+    "targetBuyer": "Renewable energy developers, energy PE firms, industrial conglomerates",
+    "linkedOpportunity": "OPP-006"
+  },
+  {
+    "id": "SVC-007",
+    "name": "Manufacturing Financial Model",
+    "category": "SaaS Financial Model",
+    "industry": "Manufacturing",
+    "price": "₹34,999",
+    "currency": "INR",
+    "description": "Manufacturing unit economics model with PLI compliance tracking, Industry 4.0 capex ROI analysis, DPIIT documentation templates, operational transformation roadmap, and digital adoption KPI dashboards.",
+    "outcomes": [
+      "PLI compliance documentation and tracking model",
+      "Industry 4.0 investment ROI analysis",
+      "DPIIT submission templates",
+      "Digital operations KPI dashboard"
+    ],
+    "engagementType": "Self-serve + Advisory",
+    "deliveryTimeline": "Immediate download + 2-week onboarding",
+    "targetBuyer": "Manufacturing CFOs, PLI beneficiary firms, industrial group strategy teams",
+    "linkedOpportunity": "OPP-007"
+  },
+  {
+    "id": "SVC-008",
+    "name": "Infrastructure Strategy Model",
+    "category": "SaaS Financial Model",
+    "industry": "Infrastructure",
+    "price": "₹44,999",
+    "currency": "INR",
+    "description": "Smart city and urban infrastructure investment model with city SPV financial planning, technology platform ROI analysis, public-private partnership structuring, MoHUA grant utilisation tracking, and investor presentation templates.",
+    "outcomes": [
+      "City SPV investment feasibility model",
+      "Smart city technology platform ROI",
+      "PPP structuring and financial projections",
+      "MoHUA grant utilisation tracker"
+    ],
+    "engagementType": "Self-serve + Advisory",
+    "deliveryTimeline": "Immediate download + 3-week onboarding",
+    "targetBuyer": "City SPV CEOs, infrastructure PE firms, smart city platform companies",
+    "linkedOpportunity": "OPP-008"
+  },
+  {
+    "id": "SVC-009",
+    "name": "Boardroom Advisory Sprint",
+    "category": "Boardroom Advisory Sprint",
+    "industry": "Cross-sector",
+    "price": "₹2,49,999",
+    "currency": "INR",
+    "description": "Executive-level strategic advisory engagement for C-suite and board-level decision making. Covers market entry intelligence, competitive strategy, regulatory navigation, and investment thesis development delivered as a structured 10-week sprint.",
+    "outcomes": [
+      "Executive strategy brief and opportunity roadmap",
+      "Competitive intelligence report",
+      "Board-ready presentation deck",
+      "12-month revenue realisation action plan"
+    ],
+    "engagementType": "Advisory Sprint (10 weeks)",
+    "deliveryTimeline": "10-week engagement",
+    "targetBuyer": "CEOs, CFOs, Board members, strategy heads",
+    "linkedOpportunity": null
+  },
+  {
+    "id": "SVC-010",
+    "name": "SaaS Financial Model",
+    "category": "SaaS Financial Model",
+    "industry": "Technology",
+    "price": "₹29,999",
+    "currency": "INR",
+    "description": "Comprehensive SaaS business financial model covering MRR/ARR modelling, customer acquisition cost analysis, LTV/CAC ratio optimisation, cohort revenue projections, and investor-ready SaaS metrics dashboards.",
+    "outcomes": [
+      "MRR/ARR growth model with scenario analysis",
+      "CAC and LTV optimisation framework",
+      "Cohort-based revenue projections",
+      "SaaS investor metrics dashboard"
+    ],
+    "engagementType": "Self-serve",
+    "deliveryTimeline": "Immediate download",
+    "targetBuyer": "SaaS founders, tech CFOs, VC-backed technology companies",
+    "linkedOpportunity": null
+  }
+]

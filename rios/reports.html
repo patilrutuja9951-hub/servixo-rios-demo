@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' cdn.jsdelivr.net cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' fonts.googleapis.com cdnjs.cloudflare.com; font-src 'self' fonts.gstatic.com cdnjs.cloudflare.com; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
+  <title>Reports Center — RIOS</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-icon"><i class="fas fa-satellite-dish"></i></div>
+      <div class="logo-text">
+        <div class="logo-name">RIOS</div>
+        <div class="logo-sub">Servixo Intelligence</div>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section-label">INTELLIGENCE</div>
+      <a href="dashboard.html" class="nav-item"><i class="fas fa-th-large"></i><span>Dashboard</span></a>
+      <a href="signals.html" class="nav-item"><i class="fas fa-satellite-dish"></i><span>Signal Library</span></a>
+      <a href="opportunities.html" class="nav-item"><i class="fas fa-crosshairs"></i><span>Opportunity Board</span></a>
+      <div class="nav-section-label">REPORTS</div>
+      <a href="reports.html" class="nav-item"><i class="fas fa-file-alt"></i><span>Reports Center</span></a>
+      <div class="nav-section-label">MARKETPLACE</div>
+      <a href="marketplace.html" class="nav-item"><i class="fas fa-store"></i><span>Marketplace</span></a>
+      <div class="nav-section-label">SYSTEM</div>
+      <a href="admin.html" class="nav-item"><i class="fas fa-sliders-h"></i><span>Admin Panel</span></a>
+      <a href="profile.html" class="nav-item"><i class="fas fa-user-circle"></i><span>Profile</span></a>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="sidebar-chain">
+        <div class="chain-node"><span class="chain-label">SIG</span><span data-chain="sig" class="chain-val">—</span></div>
+        <span class="chain-arr">▸</span>
+        <div class="chain-node"><span class="chain-label">OPP</span><span data-chain="opp" class="chain-val">—</span></div>
+        <span class="chain-arr">▸</span>
+        <div class="chain-node"><span class="chain-label">₹</span><span data-chain="pipe" class="chain-val">—</span></div>
+      </div>
+      <div class="sidebar-status">
+        <div class="status-dot"></div>
+        <span>Intelligence Feed Active</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Wrapper -->
+  <div class="main-wrapper">
+
+    <!-- Topbar -->
+    <header class="topbar">
+      <button class="sidebar-toggle" id="sidebar-toggle">
+        <i class="fas fa-bars"></i>
+      </button>
+      <div class="topbar-breadcrumb">
+        <span class="topbar-section">RIOS</span>
+        <i class="fas fa-chevron-right" style="font-size:10px"></i>
+        <span>Reports Center</span>
+      </div>
+      <div class="topbar-actions">
+        <button class="topbar-btn" title="Search (Ctrl+K)" onclick="RIOS.openSearch()">
+          <i class="fas fa-search"></i>
+        </button>
+        <button class="topbar-btn" onclick="RIOS.openNotifPanel()">
+          <i class="fas fa-bell"></i>
+          <span class="topbar-btn-badge">3</span>
+        </button>
+        <div class="topbar-user">
+          <div class="topbar-avatar">AM</div>
+          <div class="topbar-user-info">
+            <div class="topbar-user-name">Aarav Mehta</div>
+            <div class="topbar-user-role">Chief Intelligence Officer</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Page Content -->
+    <main class="page-content">
+
+      <!-- Page Header -->
+      <div class="page-header">
+        <div>
+          <div class="page-title">Reports Center</div>
+          <div class="page-subtitle">Intelligence reports and boardroom-grade analysis</div>
+        </div>
+        <div class="page-header-actions">
+          <button class="btn btn-primary btn-sm demo-btn" onclick="RIOS.toast('Report generation pipeline — coming soon','info')">
+            <i class="fas fa-plus"></i> Generate Report
+          </button>
+        </div>
+      </div>
+
+      <!-- Report Type Tabs -->
+      <div class="report-type-tabs">
+        <button class="report-type-tab active" data-type="all">
+          <i class="fas fa-layer-group"></i> All Reports
+        </button>
+        <button class="report-type-tab" data-type="Boardroom Report">
+          <i class="fas fa-chess-king"></i> Boardroom
+        </button>
+        <button class="report-type-tab" data-type="Analyst Report">
+          <i class="fas fa-chart-bar"></i> Analyst
+        </button>
+        <button class="report-type-tab" data-type="Consultant Report">
+          <i class="fas fa-briefcase"></i> Consultant
+        </button>
+        <button class="report-type-tab" data-type="Scout Report">
+          <i class="fas fa-binoculars"></i> Scout
+        </button>
+      </div>
+
+      <!-- Reports Grid -->
+      <div id="reports-grid" class="reports-grid">
+        <div style="grid-column:1/-1;text-align:center;padding:60px 20px;color:var(--text-muted)">
+          <i class="fas fa-spinner fa-spin" style="font-size:24px;margin-bottom:12px;display:block"></i>
+          Loading reports…
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/reports.js"></script>
+</body>
+</html>

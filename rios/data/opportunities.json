@@ -1,0 +1,494 @@
+[
+  {
+    "id": "OPP-001",
+    "name": "National Data Infrastructure Transformation",
+    "industry": "Government",
+    "region": "Pan-India",
+    "score": 94,
+    "revenuePotentialScore": 96,
+    "marketUrgencyScore": 88,
+    "strategicAlignmentScore": 93,
+    "evidenceStrengthScore": 95,
+    "probabilityScore": 92,
+    "confidence": 95,
+    "pipelineValue": "38.9",
+    "pipelineUnit": "Cr",
+    "pipelineType": "Sourced",
+    "signalClass": "DATA",
+    "geo": "India",
+    "revenueWindow": "Q2 2026",
+    "status": "Pursue",
+    "signalId": "SIG-001",
+    "summary": "The National Data Modernization Initiative creates a direct, high-confidence advisory opportunity for Servixo Intelligence. All 36 central ministries and state departments require data governance frameworks, cloud migration roadmaps, and transformation advisory — positioning Servixo's Government Digital Transformation Model as the reference tool for implementation teams.",
+    "impactArea": "Data Infrastructure & Digital Governance",
+    "marketSize": "₹52,000 Cr Government Allocation",
+    "estimatedSpend": "₹38,900 - 52,000 Cr",
+    "forecastWindow": "Q1 2026 - Q4 2027",
+    "evidence": [
+      {
+        "title": "MeitY National Data Policy 2025 - Full Gazette",
+        "confidence": 97,
+        "tier": "Tier 1",
+        "source": "Ministry of Electronics & IT — Official Gazette Notification"
+      },
+      {
+        "title": "Cabinet Approval — Digital Governance Transformation Budget",
+        "confidence": 95,
+        "tier": "Tier 1",
+        "source": "Cabinet Secretariat Press Release"
+      },
+      {
+        "title": "NASSCOM Government Technology Outlook 2025",
+        "confidence": 88,
+        "tier": "Tier 2",
+        "source": "NASSCOM Research Division"
+      }
+    ],
+    "recommendedAsset": {
+      "name": "Government Digital Transformation Model",
+      "category": "SaaS Financial Model",
+      "price": "₹39,999",
+      "description": "End-to-end financial and operational model for government digital transformation projects including cloud migration costing, data governance ROI framework, stakeholder reporting templates, and ministry-level implementation roadmaps."
+    },
+    "executiveActions": [
+      "Engage Secretary-level officials in top 10 ministries directly through intelligence briefings",
+      "Position Government Digital Transformation Model as standard reference in MeitY implementation guidelines",
+      "Develop state-government specific versions for Maharashtra, Tamil Nadu, and Karnataka"
+    ],
+    "riskFactors": [
+      "Government procurement cycles extend 12-24 months in some ministries",
+      "Large IT vendors (TCS, Infosys, Wipro) have incumbent relationships",
+      "Budget disbursement may be phased across multiple fiscal years"
+    ],
+    "priorityLevel": "Tier 1 - Immediate Action"
+  },
+  {
+    "id": "OPP-002",
+    "name": "AI Compliance Readiness Program",
+    "industry": "Technology",
+    "region": "Pan-India",
+    "score": 91,
+    "revenuePotentialScore": 93,
+    "marketUrgencyScore": 90,
+    "strategicAlignmentScore": 92,
+    "evidenceStrengthScore": 91,
+    "probabilityScore": 89,
+    "confidence": 92,
+    "pipelineValue": "24.6",
+    "pipelineUnit": "Cr",
+    "pipelineType": "Sourced",
+    "signalClass": "AI",
+    "geo": "India",
+    "revenueWindow": "Q3 2026",
+    "status": "Pursue",
+    "signalId": "SIG-002",
+    "summary": "The NITI Aayog AI Governance Framework creates a structured compliance burden across India's enterprise technology sector. Firms deploying AI at scale need AI Ethics Boards, algorithmic audit capabilities, and NITI Aayog attestation processes — creating a significant advisory opportunity for Servixo's AI Governance Strategy Pack and boardroom advisory services.",
+    "impactArea": "AI Compliance & Ethics Governance",
+    "marketSize": "₹2.4 Lakh Cr AI Enterprise Spend (India, 2026E)",
+    "estimatedSpend": "₹24,600 - 32,000 Cr",
+    "forecastWindow": "Q3 2026 - Q3 2027",
+    "evidence": [
+      {
+        "title": "NITI Aayog AI Governance Framework v2.0",
+        "confidence": 94,
+        "tier": "Tier 1",
+        "source": "NITI Aayog — Official Policy Document"
+      },
+      {
+        "title": "Enterprise AI Compliance Readiness Survey India 2025",
+        "confidence": 87,
+        "tier": "Tier 2",
+        "source": "NASSCOM — AI Policy Research"
+      },
+      {
+        "title": "Global AI Regulation Tracker — India Chapter",
+        "confidence": 83,
+        "tier": "Tier 2",
+        "source": "Stanford HAI India Policy Research"
+      }
+    ],
+    "recommendedAsset": {
+      "name": "AI Governance Strategy Pack",
+      "category": "Boardroom Advisory Sprint",
+      "price": "₹1,49,999",
+      "description": "Comprehensive AI governance advisory engagement covering AI Ethics Board establishment, algorithmic audit framework design, NITI Aayog compliance mapping, AI risk classification system, and board-ready governance presentation."
+    },
+    "executiveActions": [
+      "Target Chief AI Officers and CTOs of top 200 AI-deploying enterprises",
+      "Develop AI Ethics Board establishment kit as a lead generation tool",
+      "Create NITI Aayog attestation checklist and diagnostic assessment"
+    ],
+    "riskFactors": [
+      "NITI Aayog framework timelines may be extended",
+      "Global AI regulation shifts may influence domestic mandates",
+      "Large consulting firms entering AI governance space aggressively"
+    ],
+    "priorityLevel": "Tier 1 - Immediate Action"
+  },
+  {
+    "id": "OPP-003",
+    "name": "Preschool Expansion Wave",
+    "industry": "Education",
+    "region": "Pan-India",
+    "score": 88,
+    "revenuePotentialScore": 90,
+    "marketUrgencyScore": 85,
+    "strategicAlignmentScore": 89,
+    "evidenceStrengthScore": 88,
+    "probabilityScore": 86,
+    "confidence": 89,
+    "pipelineValue": "12.4",
+    "pipelineUnit": "Cr",
+    "pipelineType": "Sourced",
+    "signalClass": "EDU",
+    "geo": "India",
+    "revenueWindow": "Q3 2026",
+    "status": "High Priority",
+    "signalId": "SIG-003",
+    "summary": "The Digital Education Expansion Mission's requirement for financial modelling documentation as a prerequisite for preschool licence approval creates a direct, high-conversion opportunity for Servixo's Preschool Financial Model. Private operators entering the 2 lakh new centre programme must submit financial projections — making the model a non-discretionary purchase.",
+    "impactArea": "Education Infrastructure & Curriculum Technology",
+    "marketSize": "₹45,000 Cr Government Allocation",
+    "estimatedSpend": "₹12,400 - 18,000 Cr",
+    "forecastWindow": "Q2 2026 - Q4 2027",
+    "evidence": [
+      {
+        "title": "Ministry of Education Gazette Notification EDU/2025/441",
+        "confidence": 92,
+        "tier": "Tier 1",
+        "source": "Ministry of Education — Official Gazette"
+      },
+      {
+        "title": "State Education Department Implementation Guidelines (18 States)",
+        "confidence": 88,
+        "tier": "Tier 1",
+        "source": "Collated State Education Departments"
+      },
+      {
+        "title": "FICCI Education Sector Investment Report Q2 2025",
+        "confidence": 82,
+        "tier": "Tier 2",
+        "source": "FICCI Research & Analysis Division"
+      }
+    ],
+    "recommendedAsset": {
+      "name": "Preschool Financial Model",
+      "category": "SaaS Financial Model",
+      "price": "₹24,999",
+      "description": "End-to-end financial model for preschool operators including unit economics, capacity planning, regulatory cost mapping, franchise structuring, and investor-ready projections. Aligned to MoE licence application requirements."
+    },
+    "executiveActions": [
+      "Embed Preschool Financial Model in MoE digital application portal as recommended tool",
+      "Engage top 10 preschool franchise operators for co-branded versions",
+      "Target state education departments in UP, Maharashtra, Rajasthan for bulk licensing"
+    ],
+    "riskFactors": [
+      "State-level implementation timelines vary significantly",
+      "NGO-backed free tools may undercut premium positioning",
+      "Procurement cycles for government approvals may exceed 18 months"
+    ],
+    "priorityLevel": "Tier 1 - High Priority"
+  },
+  {
+    "id": "OPP-004",
+    "name": "Healthcare Modernization Initiative",
+    "industry": "Healthcare",
+    "region": "Pan-India",
+    "score": 86,
+    "revenuePotentialScore": 88,
+    "marketUrgencyScore": 82,
+    "strategicAlignmentScore": 87,
+    "evidenceStrengthScore": 85,
+    "probabilityScore": 83,
+    "confidence": 87,
+    "pipelineValue": "19.8",
+    "pipelineUnit": "Cr",
+    "pipelineType": "Sourced",
+    "signalClass": "HEALTH",
+    "geo": "India",
+    "revenueWindow": "Q3 2026",
+    "status": "High Priority",
+    "signalId": "SIG-004",
+    "summary": "The National Healthcare Digitization Policy creates structured advisory demand for hospital financial modelling, digital transformation feasibility studies, and investment planning tools. Private hospital chains and healthcare PE firms need comprehensive financial frameworks to assess the modernization investment and demonstrate compliance readiness.",
+    "impactArea": "Healthcare Digital Operations & Investment Advisory",
+    "marketSize": "₹22,000 Cr Policy Allocation",
+    "estimatedSpend": "₹19,800 - 26,000 Cr",
+    "forecastWindow": "Q2 2026 - Q4 2027",
+    "evidence": [
+      {
+        "title": "MoHFW National Healthcare Digitization Policy 2025",
+        "confidence": 89,
+        "tier": "Tier 1",
+        "source": "Ministry of Health & Family Welfare"
+      },
+      {
+        "title": "India Private Healthcare Investment Report 2025",
+        "confidence": 84,
+        "tier": "Tier 2",
+        "source": "EY India Healthcare Practice"
+      },
+      {
+        "title": "IDA Hospital Technology Survey 2025",
+        "confidence": 80,
+        "tier": "Tier 2",
+        "source": "Indian Hospital Association"
+      }
+    ],
+    "recommendedAsset": {
+      "name": "Healthcare Financial Model",
+      "category": "SaaS Financial Model",
+      "price": "₹27,999",
+      "description": "Comprehensive hospital and clinic financial model covering NABH compliance costing, digital infrastructure capex planning, government scheme revenue modelling, patient volume projections, and healthcare PE investor reporting."
+    },
+    "executiveActions": [
+      "Target CFOs of top 100 private hospital chains immediately",
+      "Engage healthcare-focused PE and VC firms for embedded advisory positioning",
+      "Develop MoHFW compliance readiness assessment as a lead generation diagnostic"
+    ],
+    "riskFactors": [
+      "Digital adoption timeline risk in Tier 3 hospital facilities",
+      "Government scheme revenue projections carry implementation uncertainty",
+      "Healthcare regulation complexity varies by state"
+    ],
+    "priorityLevel": "Tier 1 - High Priority"
+  },
+  {
+    "id": "OPP-005",
+    "name": "Cyber Compliance Transformation",
+    "industry": "BFSI",
+    "region": "Pan-India",
+    "score": 96,
+    "revenuePotentialScore": 98,
+    "marketUrgencyScore": 99,
+    "strategicAlignmentScore": 95,
+    "evidenceStrengthScore": 97,
+    "probabilityScore": 94,
+    "confidence": 97,
+    "pipelineValue": "44.3",
+    "pipelineUnit": "Cr",
+    "pipelineType": "Sourced",
+    "signalClass": "CYBER",
+    "geo": "India",
+    "revenueWindow": "Q4 2026",
+    "status": "Pursue",
+    "signalId": "SIG-005",
+    "summary": "The joint RBI-CERT-In Cyber Security Compliance Mandate with banking licence suspension as the non-compliance consequence creates the most urgent, highest-certainty advisory opportunity in the RIOS pipeline. Every BFSI institution is actively seeking compliance advisory, SOC implementation guidance, and board-level cyber risk frameworks with extreme urgency.",
+    "impactArea": "Cyber Risk Advisory & Compliance Transformation",
+    "marketSize": "₹14,000 Cr India BFSI Cybersecurity Market (2026E)",
+    "estimatedSpend": "₹44,300 - 58,000 Cr",
+    "forecastWindow": "Q3 2026 - Q2 2027",
+    "evidence": [
+      {
+        "title": "RBI Circular RBI/2025/112 — Cybersecurity Framework",
+        "confidence": 99,
+        "tier": "Tier 1",
+        "source": "Reserve Bank of India — Official Circular"
+      },
+      {
+        "title": "CERT-In Directive CI-25-088 — BFSI Cyber Compliance",
+        "confidence": 98,
+        "tier": "Tier 1",
+        "source": "CERT-In Official Directive"
+      },
+      {
+        "title": "IBA Cybersecurity Readiness Survey Q2 2025",
+        "confidence": 91,
+        "tier": "Tier 2",
+        "source": "Indian Banks' Association"
+      }
+    ],
+    "recommendedAsset": {
+      "name": "Cyber Risk Advisory Sprint",
+      "category": "Boardroom Advisory Sprint",
+      "price": "₹1,99,999",
+      "description": "Intensive 8-week cyber compliance transformation engagement covering BFSI gap analysis, SOC design and vendor selection, ISO 27001 roadmap, RBI/CERT-In attestation preparation, and board cyber risk communication framework."
+    },
+    "executiveActions": [
+      "Immediate outreach to CISOs and CROs of all NBFC clients — Q4 2026 deadline",
+      "Deploy RBI cyber compliance readiness scorecard as emergency lead generation tool",
+      "Target Board Risk Committees of mid-tier banks for urgent advisory engagement"
+    ],
+    "riskFactors": [
+      "Q4 2026 deadline is immovable — urgency is the conversion driver",
+      "Big 4 firms are aggressively competing in this space",
+      "Some NBFCs may lack budget for premium advisory; price sensitivity risk"
+    ],
+    "priorityLevel": "Tier 1 - URGENT (Q4 2026 Deadline)"
+  },
+  {
+    "id": "OPP-006",
+    "name": "Renewable Energy Expansion Program",
+    "industry": "Energy",
+    "region": "Rajasthan, Gujarat, AP, Tamil Nadu",
+    "score": 84,
+    "revenuePotentialScore": 86,
+    "marketUrgencyScore": 79,
+    "strategicAlignmentScore": 85,
+    "evidenceStrengthScore": 83,
+    "probabilityScore": 81,
+    "confidence": 85,
+    "pipelineValue": "28.1",
+    "pipelineUnit": "Cr",
+    "pipelineType": "Estimate",
+    "signalClass": "ESG",
+    "geo": "India",
+    "revenueWindow": "Q1 2027",
+    "status": "Monitor",
+    "signalId": "SIG-006",
+    "summary": "The ₹85,000 Cr Green Energy Investment Incentive creates advisory demand among renewable energy developers, energy-sector PE firms, and industrial conglomerates transitioning their energy mix. Investment feasibility modelling and ESG transition roadmaps are prerequisites for incentive access — directly aligning with Servixo's Energy Financial Model.",
+    "impactArea": "Renewable Energy Investment & Financial Advisory",
+    "marketSize": "₹85,000 Cr MNRE Incentive Pool",
+    "estimatedSpend": "₹28,100 - 38,000 Cr",
+    "forecastWindow": "Q2 2026 - Q4 2028",
+    "evidence": [
+      {
+        "title": "MNRE Green Energy Investment Policy 2025",
+        "confidence": 93,
+        "tier": "Tier 1",
+        "source": "Ministry of New & Renewable Energy"
+      },
+      {
+        "title": "India Renewable Energy Market Outlook 2025-2030",
+        "confidence": 84,
+        "tier": "Tier 2",
+        "source": "BloombergNEF India Research"
+      }
+    ],
+    "recommendedAsset": {
+      "name": "Energy Financial Model",
+      "category": "SaaS Financial Model",
+      "price": "₹34,999",
+      "description": "Solar, wind, and green hydrogen project finance model with MNRE incentive calculators, ESG transition ROI analysis, debt-equity structuring templates, and lender-ready investment presentations."
+    },
+    "executiveActions": [
+      "Target top 50 renewable energy developers in Rajasthan and Gujarat",
+      "Engage green bond issuers for co-positioning with Energy Financial Model",
+      "Develop MNRE incentive eligibility diagnostic as lead magnet"
+    ],
+    "riskFactors": [
+      "Longer revenue window extends conversion cycle to 2026-2027",
+      "Regulatory uncertainty in green hydrogen incentive structures",
+      "Energy sector PE firms have in-house modelling capabilities"
+    ],
+    "priorityLevel": "Tier 2 - Monitor & Prepare"
+  },
+  {
+    "id": "OPP-007",
+    "name": "Industry 4.0 Adoption Initiative",
+    "industry": "Manufacturing",
+    "region": "Maharashtra, Gujarat, Tamil Nadu, Haryana",
+    "score": 82,
+    "revenuePotentialScore": 84,
+    "marketUrgencyScore": 76,
+    "strategicAlignmentScore": 83,
+    "evidenceStrengthScore": 81,
+    "probabilityScore": 79,
+    "confidence": 84,
+    "pipelineValue": "16.7",
+    "pipelineUnit": "Cr",
+    "pipelineType": "Estimate",
+    "signalClass": "MFG",
+    "geo": "India",
+    "revenueWindow": "Q2 2027",
+    "status": "Monitor",
+    "signalId": "SIG-007",
+    "summary": "The Manufacturing Digitization Program's linkage of PLI benefits to Industry 4.0 adoption creates compliance-driven demand for operational transformation advisory. PLI beneficiaries must demonstrate digital adoption to qualify for incentive disbursements — making transformation roadmaps and financial models non-discretionary compliance expenditure.",
+    "impactArea": "Manufacturing Digital Operations & Transformation",
+    "marketSize": "₹28,000 Cr PLI Extension Allocation",
+    "estimatedSpend": "₹16,700 - 22,000 Cr",
+    "forecastWindow": "Q3 2026 - Q2 2028",
+    "evidence": [
+      {
+        "title": "DPIIT Manufacturing Digitization Circular 2025",
+        "confidence": 86,
+        "tier": "Tier 1",
+        "source": "Department for Promotion of Industry & Internal Trade"
+      },
+      {
+        "title": "CII Industry 4.0 Readiness Survey India 2025",
+        "confidence": 81,
+        "tier": "Tier 2",
+        "source": "Confederation of Indian Industry"
+      }
+    ],
+    "recommendedAsset": {
+      "name": "Manufacturing Financial Model",
+      "category": "SaaS Financial Model",
+      "price": "₹34,999",
+      "description": "Manufacturing unit economics model with PLI compliance tracking, Industry 4.0 capex ROI analysis, DPIIT documentation templates, operational transformation roadmap, and digital adoption KPI dashboards."
+    },
+    "executiveActions": [
+      "Target top 200 PLI beneficiary firms in Maharashtra, Gujarat, and Tamil Nadu",
+      "Partner with Industry 4.0 solution vendors for co-marketing and embedded advisory",
+      "Develop PLI compliance diagnostic as the primary conversion entry point"
+    ],
+    "riskFactors": [
+      "PLI disbursement delays affect urgency among mid-tier manufacturers",
+      "Compliance complexity varies significantly across 14 manufacturing sectors",
+      "Longer revenue window reduces pipeline urgency score"
+    ],
+    "priorityLevel": "Tier 2 - Monitor & Prepare"
+  },
+  {
+    "id": "OPP-008",
+    "name": "Smart City Technology Transformation",
+    "industry": "Infrastructure",
+    "region": "100 Smart Cities — Pan-India",
+    "score": 93,
+    "revenuePotentialScore": 95,
+    "marketUrgencyScore": 91,
+    "strategicAlignmentScore": 92,
+    "evidenceStrengthScore": 93,
+    "probabilityScore": 91,
+    "confidence": 94,
+    "pipelineValue": "35.2",
+    "pipelineUnit": "Cr",
+    "pipelineType": "Sourced",
+    "signalClass": "GOV",
+    "geo": "India",
+    "revenueWindow": "Q3 2026",
+    "status": "Pursue",
+    "signalId": "SIG-009",
+    "summary": "The Smart Cities Mission Phase II with ₹72,000 Cr allocation creates large-scale infrastructure strategy and financial advisory demand. City SPVs, urban local bodies, and infrastructure PE firms require investment feasibility models, urban technology platform strategy, and boardroom-grade financial frameworks to access Smart City funds and plan deployments.",
+    "impactArea": "Urban Technology & Infrastructure Advisory",
+    "marketSize": "₹72,000 Cr MoHUA Smart Cities Allocation",
+    "estimatedSpend": "₹35,200 - 46,000 Cr",
+    "forecastWindow": "Q3 2026 - Q3 2027",
+    "evidence": [
+      {
+        "title": "MoHUA Smart Cities Mission Phase II Policy Document",
+        "confidence": 96,
+        "tier": "Tier 1",
+        "source": "Ministry of Housing & Urban Affairs"
+      },
+      {
+        "title": "Smart Cities Mission Implementation Guidelines",
+        "confidence": 93,
+        "tier": "Tier 1",
+        "source": "Smart Cities Mission SPV Consortium"
+      },
+      {
+        "title": "Infrastructure Intelligence India 2025 Report",
+        "confidence": 86,
+        "tier": "Tier 2",
+        "source": "CRISIL Infrastructure Advisory"
+      }
+    ],
+    "recommendedAsset": {
+      "name": "Infrastructure Strategy Model",
+      "category": "SaaS Financial Model",
+      "price": "₹44,999",
+      "description": "Smart city and urban infrastructure investment model with city SPV financial planning, technology platform ROI analysis, public-private partnership structuring, MoHUA grant utilisation tracking, and investor presentation templates."
+    },
+    "executiveActions": [
+      "Engage City SPV CEOs and Smart City Mission Directors in top 20 cities",
+      "Position Infrastructure Strategy Model as reference tool in MoHUA implementation framework",
+      "Target infrastructure PE firms investing in Smart City platform companies"
+    ],
+    "riskFactors": [
+      "Smart City fund disbursement subject to project completion benchmarks",
+      "City SPV procurement processes have complex approval chains",
+      "Political transitions at state level may affect project prioritization"
+    ],
+    "priorityLevel": "Tier 1 - Immediate Action"
+  }
+]

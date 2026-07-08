@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ACT-001",
+    "type": "report",
+    "icon": "file-alt",
+    "user": "Aarav Mehta",
+    "text": "Generated <strong>Boardroom Intelligence Report</strong> for National Data Infrastructure Transformation",
+    "time": "Today, 09:15 AM",
+    "timestamp": "2026-06-22T09:15:00"
+  },
+  {
+    "id": "ACT-002",
+    "type": "view",
+    "icon": "eye",
+    "user": "Aarav Mehta",
+    "text": "Reviewed opportunity detail — <strong>Cyber Compliance Transformation</strong> (Score: 96)",
+    "time": "Today, 10:42 AM",
+    "timestamp": "2026-06-22T10:42:00"
+  },
+  {
+    "id": "ACT-003",
+    "type": "export",
+    "icon": "download",
+    "user": "Priya Sharma",
+    "text": "Downloaded <strong>Executive Revenue Forecast Report</strong> — Cyber Compliance Transformation",
+    "time": "Today, 11:30 AM",
+    "timestamp": "2026-06-22T11:30:00"
+  },
+  {
+    "id": "ACT-004",
+    "type": "signal",
+    "icon": "satellite-dish",
+    "user": "Rohan Kulkarni",
+    "text": "Flagged signal <strong>Defense Technology Modernization Initiative</strong> as High Priority",
+    "time": "Yesterday, 03:20 PM",
+    "timestamp": "2026-06-21T15:20:00"
+  },
+  {
+    "id": "ACT-005",
+    "type": "settings",
+    "icon": "sliders-h",
+    "user": "Aarav Mehta",
+    "text": "Updated intelligence preferences — added <strong>ESG</strong> and <strong>Manufacturing</strong> to tracking",
+    "time": "Yesterday, 10:00 AM",
+    "timestamp": "2026-06-21T10:00:00"
+  },
+  {
+    "id": "ACT-006",
+    "type": "report",
+    "icon": "file-alt",
+    "user": "Rohan Kulkarni",
+    "text": "Generated <strong>Executive Revenue Forecast Report</strong> for Cyber Compliance Transformation",
+    "time": "2 days ago, 04:15 PM",
+    "timestamp": "2026-06-20T16:15:00"
+  },
+  {
+    "id": "ACT-007",
+    "type": "view",
+    "icon": "eye",
+    "user": "Ananya Iyer",
+    "text": "Reviewed signal — <strong>SME Growth Financing Scheme</strong> (Confidence: 88%)",
+    "time": "2 days ago, 02:30 PM",
+    "timestamp": "2026-06-20T14:30:00"
+  },
+  {
+    "id": "ACT-008",
+    "type": "save",
+    "icon": "bookmark",
+    "user": "Karan Deshmukh",
+    "text": "Saved opportunity <strong>Industry 4.0 Adoption Initiative</strong> for boardroom review",
+    "time": "3 days ago, 09:00 AM",
+    "timestamp": "2026-06-19T09:00:00"
+  }
+]

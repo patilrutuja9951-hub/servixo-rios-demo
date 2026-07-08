@@ -1,0 +1,299 @@
+/* ==========================================================================
+   RIOS — Signal Library Styles
+   ========================================================================== */
+
+/* Signal grid */
+.signals-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: var(--s6);
+  align-items: start;
+}
+
+/* Filter Panel */
+.filter-panel {
+  background: var(--bg-card);
+  border: 1px solid var(--border-default);
+  border-radius: var(--r-xl);
+  position: sticky;
+  top: calc(var(--topbar-h) + var(--s6));
+}
+
+.filter-panel-header {
+  padding: var(--s5) var(--s5);
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.filter-panel-title {
+  font-size: var(--fs-base);
+  font-weight: 700;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.filter-clear {
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: color var(--t-fast);
+}
+
+.filter-clear:hover { color: var(--gold); }
+
+.filter-section {
+  padding: var(--s4) var(--s5);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.filter-section:last-child { border-bottom: none; }
+
+.filter-section-label {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.10em;
+  margin-bottom: var(--s3);
+}
+
+.filter-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--s2) var(--s1);
+  cursor: pointer;
+  border-radius: var(--r-sm);
+  transition: background var(--t-fast);
+}
+
+.filter-option:hover { background: var(--gold-subtle); }
+
+.filter-option-left {
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+}
+
+.filter-checkbox {
+  width: 16px;
+  height: 16px;
+  border: 1.5px solid var(--border-emphasis);
+  border-radius: 3px;
+  background: var(--bg-input);
+  appearance: none;
+  cursor: pointer;
+  position: relative;
+  flex-shrink: 0;
+  transition: all var(--t-fast);
+}
+
+.filter-checkbox:checked {
+  background: var(--gold-gradient);
+  border-color: var(--gold);
+}
+
+.filter-checkbox:checked::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 5px;
+  width: 4px;
+  height: 7px;
+  border: 1.5px solid var(--text-inverse);
+  border-top: none;
+  border-left: none;
+  transform: rotate(45deg);
+}
+
+.filter-option-label {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+
+.filter-count {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+  background: var(--bg-elevated);
+  padding: 1px 6px;
+  border-radius: var(--r-full);
+}
+
+/* Signal Cards */
+.signals-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s4);
+}
+
+.signal-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-default);
+  border-radius: var(--r-xl);
+  padding: var(--s5) var(--s6);
+  cursor: pointer;
+  transition: all var(--t-base);
+  position: relative;
+  overflow: hidden;
+}
+
+.signal-card:hover {
+  border-color: var(--border-focus);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.signal-card.critical { border-left: 3px solid var(--red); }
+.signal-card.high { border-left: 3px solid var(--orange); }
+.signal-card.medium { border-left: 3px solid var(--yellow); }
+.signal-card.low { border-left: 3px solid var(--green); }
+
+.signal-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--s4);
+  margin-bottom: var(--s4);
+}
+
+.signal-card-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  flex-wrap: wrap;
+}
+
+.signal-card-title {
+  font-family: var(--font-heading);
+  font-size: var(--fs-xl);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: var(--s2);
+  line-height: 1.3;
+}
+
+.signal-card-summary {
+  font-size: var(--fs-base);
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: var(--s4);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.signal-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s4);
+  flex-wrap: wrap;
+}
+
+.signal-card-info {
+  display: flex;
+  align-items: center;
+  gap: var(--s5);
+}
+
+.signal-info-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+}
+
+.signal-info-item i { font-size: 11px; color: var(--gold-dim); }
+.signal-info-item span { color: var(--text-secondary); }
+
+.signal-opportunity-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  color: var(--gold);
+  text-decoration: none;
+  padding: 4px 10px;
+  border: 1px solid var(--border-focus);
+  border-radius: var(--r-full);
+  background: var(--gold-subtle);
+  transition: all var(--t-fast);
+  white-space: nowrap;
+}
+
+.signal-opportunity-link:hover {
+  background: var(--gold-glow-sm);
+  color: var(--gold-light);
+}
+
+/* Signal stats bar */
+.signal-stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--s4);
+  margin-bottom: var(--s6);
+}
+
+.signal-stat-mini {
+  background: var(--bg-card);
+  border: 1px solid var(--border-default);
+  border-radius: var(--r-lg);
+  padding: var(--s4) var(--s5);
+  text-align: center;
+}
+
+.signal-stat-mini-value {
+  font-family: var(--font-mono);
+  font-size: var(--fs-3xl);
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1;
+}
+
+.signal-stat-mini-label {
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-top: var(--s2);
+}
+
+/* Toolbar */
+.signals-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s4);
+  margin-bottom: var(--s5);
+  flex-wrap: wrap;
+}
+
+.signals-count {
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+}
+
+.signals-count span {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.sort-group {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+}
+
+@media (max-width: 900px) {
+  .signals-layout { grid-template-columns: 1fr; }
+  .filter-panel { position: static; }
+  .signal-stats-row { grid-template-columns: 1fr 1fr; }
+}

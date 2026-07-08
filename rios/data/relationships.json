@@ -1,0 +1,40 @@
+{
+  "signalToOpportunity": {
+    "SIG-001": "OPP-001",
+    "SIG-002": "OPP-002",
+    "SIG-003": "OPP-003",
+    "SIG-004": "OPP-004",
+    "SIG-005": "OPP-005",
+    "SIG-006": "OPP-006",
+    "SIG-007": "OPP-007",
+    "SIG-009": "OPP-008"
+  },
+  "opportunityToReport": {
+    "OPP-001": "REP-001",
+    "OPP-005": "REP-002",
+    "OPP-003": "REP-003",
+    "OPP-002": "REP-004",
+    "OPP-006": "REP-005",
+    "OPP-008": "REP-006"
+  },
+  "opportunityToService": {
+    "OPP-001": "SVC-001",
+    "OPP-002": "SVC-002",
+    "OPP-003": "SVC-003",
+    "OPP-004": "SVC-004",
+    "OPP-005": "SVC-005",
+    "OPP-006": "SVC-006",
+    "OPP-007": "SVC-007",
+    "OPP-008": "SVC-008"
+  },
+  "relatedOpportunities": {
+    "OPP-001": ["OPP-008", "OPP-002", "OPP-004"],
+    "OPP-002": ["OPP-001", "OPP-004", "OPP-005"],
+    "OPP-003": ["OPP-004", "OPP-001", "OPP-007"],
+    "OPP-004": ["OPP-001", "OPP-003", "OPP-005"],
+    "OPP-005": ["OPP-002", "OPP-004", "OPP-001"],
+    "OPP-006": ["OPP-007", "OPP-008", "OPP-001"],
+    "OPP-007": ["OPP-006", "OPP-008", "OPP-001"],
+    "OPP-008": ["OPP-001", "OPP-006", "OPP-007"]
+  }
+}

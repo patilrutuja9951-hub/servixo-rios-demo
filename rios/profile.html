@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' cdn.jsdelivr.net cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' fonts.googleapis.com cdnjs.cloudflare.com; font-src 'self' fonts.gstatic.com cdnjs.cloudflare.com; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
+  <title>Profile — RIOS</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-icon"><i class="fas fa-satellite-dish"></i></div>
+      <div class="logo-text">
+        <div class="logo-name">RIOS</div>
+        <div class="logo-sub">Servixo Intelligence</div>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section-label">INTELLIGENCE</div>
+      <a href="dashboard.html" class="nav-item"><i class="fas fa-th-large"></i><span>Dashboard</span></a>
+      <a href="signals.html" class="nav-item"><i class="fas fa-satellite-dish"></i><span>Signal Library</span></a>
+      <a href="opportunities.html" class="nav-item"><i class="fas fa-crosshairs"></i><span>Opportunity Board</span></a>
+      <div class="nav-section-label">REPORTS</div>
+      <a href="reports.html" class="nav-item"><i class="fas fa-file-alt"></i><span>Reports Center</span></a>
+      <div class="nav-section-label">MARKETPLACE</div>
+      <a href="marketplace.html" class="nav-item"><i class="fas fa-store"></i><span>Marketplace</span></a>
+      <div class="nav-section-label">SYSTEM</div>
+      <a href="admin.html" class="nav-item"><i class="fas fa-sliders-h"></i><span>Admin Panel</span></a>
+      <a href="profile.html" class="nav-item"><i class="fas fa-user-circle"></i><span>Profile</span></a>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="sidebar-chain">
+        <div class="chain-node"><span class="chain-label">SIG</span><span data-chain="sig" class="chain-val">—</span></div>
+        <span class="chain-arr">▸</span>
+        <div class="chain-node"><span class="chain-label">OPP</span><span data-chain="opp" class="chain-val">—</span></div>
+        <span class="chain-arr">▸</span>
+        <div class="chain-node"><span class="chain-label">₹</span><span data-chain="pipe" class="chain-val">—</span></div>
+      </div>
+      <div class="sidebar-status">
+        <div class="status-dot"></div>
+        <span>Intelligence Feed Active</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Wrapper -->
+  <div class="main-wrapper">
+
+    <!-- Topbar -->
+    <header class="topbar">
+      <button class="sidebar-toggle" id="sidebar-toggle">
+        <i class="fas fa-bars"></i>
+      </button>
+      <div class="topbar-breadcrumb">
+        <span class="topbar-section">RIOS</span>
+        <i class="fas fa-chevron-right" style="font-size:10px"></i>
+        <span>Profile</span>
+      </div>
+      <div class="topbar-actions">
+        <button class="topbar-btn" title="Search (Ctrl+K)" onclick="RIOS.openSearch()">
+          <i class="fas fa-search"></i>
+        </button>
+        <button class="topbar-btn" onclick="RIOS.openNotifPanel()">
+          <i class="fas fa-bell"></i>
+          <span class="topbar-btn-badge">3</span>
+        </button>
+        <div class="topbar-user">
+          <div class="topbar-avatar">AM</div>
+          <div class="topbar-user-info">
+            <div class="topbar-user-name">Aarav Mehta</div>
+            <div class="topbar-user-role">Chief Intelligence Officer</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Page Content -->
+    <main class="page-content">
+
+      <!-- Profile Hero -->
+      <div class="profile-hero card">
+        <div class="profile-hero-avatar">AM</div>
+        <div class="profile-hero-info">
+          <div class="profile-hero-name">Aarav Mehta</div>
+          <div class="profile-hero-role">Chief Intelligence Officer · Servixo Intelligence</div>
+          <div class="profile-hero-meta">
+            <span><i class="fas fa-envelope"></i> aarav.mehta@servixo.in</span>
+            <span><i class="fas fa-map-marker-alt"></i> Mumbai, India</span>
+            <span><i class="fas fa-shield-alt"></i> Super Admin</span>
+            <span><i class="fas fa-clock"></i> Last login: Today, 09:00 AM</span>
+          </div>
+        </div>
+        <div class="profile-hero-actions">
+          <button class="btn btn-outline btn-sm demo-btn" onclick="RIOS.toast('Profile settings saved','success')">
+            <i class="fas fa-pen"></i> Edit Profile
+          </button>
+        </div>
+      </div>
+
+      <!-- Engagement Metrics -->
+      <div class="engagement-metrics-row">
+        <div class="engagement-metric-card">
+          <div class="em-value" id="em-reports">—</div>
+          <div class="em-label">Reports Generated</div>
+        </div>
+        <div class="engagement-metric-card">
+          <div class="em-value" id="em-opps">—</div>
+          <div class="em-label">Opportunities Reviewed</div>
+        </div>
+        <div class="engagement-metric-card">
+          <div class="em-value" id="em-signals">—</div>
+          <div class="em-label">Signals Analysed</div>
+        </div>
+        <div class="engagement-metric-card gold">
+          <div class="em-value gold" id="em-pipeline">₹220 Cr</div>
+          <div class="em-label">Pipeline Influenced</div>
+        </div>
+      </div>
+
+      <!-- Main Profile Grid -->
+      <div class="profile-grid">
+
+        <!-- Left Column -->
+        <div class="profile-col-main">
+
+          <!-- Activity Feed -->
+          <div class="profile-card card">
+            <div class="profile-card-header">
+              <div class="profile-card-title">Recent Activity</div>
+            </div>
+            <div id="activity-feed" class="activity-feed-list"></div>
+          </div>
+
+          <!-- Settings -->
+          <div class="profile-card card">
+            <div class="profile-card-header">
+              <div class="profile-card-title">Settings</div>
+            </div>
+            <div class="settings-tabs">
+              <button class="settings-tab-btn active" data-panel="intelligence">Intelligence</button>
+              <button class="settings-tab-btn" data-panel="notifications">Notifications</button>
+              <button class="settings-tab-btn" data-panel="account">Account</button>
+            </div>
+
+            <div class="settings-panel active" id="panel-intelligence">
+              <div class="settings-form">
+                <div class="settings-row">
+                  <div class="settings-label">
+                    <div class="settings-field-name">Tracked Industries</div>
+                    <div class="settings-field-desc">Receive prioritised signals for these sectors</div>
+                  </div>
+                  <div class="settings-control">
+                    <div class="tag-chips">
+                      <span class="tag">Government</span>
+                      <span class="tag">Technology</span>
+                      <span class="tag">Healthcare</span>
+                      <span class="tag">ESG</span>
+                      <span class="tag">Manufacturing</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="settings-row">
+                  <div class="settings-label">
+                    <div class="settings-field-name">Minimum Signal Confidence</div>
+                    <div class="settings-field-desc">Only show signals above this confidence level</div>
+                  </div>
+                  <div class="settings-control">
+                    <input type="range" min="50" max="95" value="70" class="range-input">
+                    <span class="range-value">70</span>%
+                  </div>
+                </div>
+                <div class="settings-row">
+                  <div class="settings-label">
+                    <div class="settings-field-name">Default Sort</div>
+                  </div>
+                  <div class="settings-control">
+                    <select class="filter-select">
+                      <option>By Score (High–Low)</option>
+                      <option>By Pipeline Value</option>
+                      <option>By Recency</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+              <button class="btn btn-primary btn-sm demo-btn" onclick="RIOS.toast('Intelligence preferences saved','success')" style="margin-top:16px">
+                <i class="fas fa-save"></i> Save Preferences
+              </button>
+            </div>
+
+            <div class="settings-panel" id="panel-notifications">
+              <div class="settings-form">
+                <div class="settings-row">
+                  <div class="settings-label">
+                    <div class="settings-field-name">Critical Signal Alerts</div>
+                    <div class="settings-field-desc">In-app notifications for Critical severity signals</div>
+                  </div>
+                  <div class="settings-control">
+                    <label class="toggle-switch">
+                      <input type="checkbox" checked>
+                      <span class="toggle-track"></span>
+                    </label>
+                  </div>
+                </div>
+                <div class="settings-row">
+                  <div class="settings-label">
+                    <div class="settings-field-name">Report Ready Alerts</div>
+                    <div class="settings-field-desc">Notify when a report is published</div>
+                  </div>
+                  <div class="settings-control">
+                    <label class="toggle-switch">
+                      <input type="checkbox" checked>
+                      <span class="toggle-track"></span>
+                    </label>
+                  </div>
+                </div>
+                <div class="settings-row">
+                  <div class="settings-label">
+                    <div class="settings-field-name">Score Change Alerts</div>
+                    <div class="settings-field-desc">Notify when a bookmarked opportunity score changes significantly</div>
+                  </div>
+                  <div class="settings-control">
+                    <label class="toggle-switch">
+                      <input type="checkbox">
+                      <span class="toggle-track"></span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+              <button class="btn btn-primary btn-sm demo-btn" onclick="RIOS.toast('Notification settings saved','success')" style="margin-top:16px">
+                <i class="fas fa-save"></i> Save
+              </button>
+            </div>
+
+            <div class="settings-panel" id="panel-account">
+              <div class="settings-form">
+                <div class="settings-row">
+                  <div class="settings-label">
+                    <div class="settings-field-name">Display Name</div>
+                  </div>
+                  <div class="settings-control">
+                    <input type="text" class="text-input" value="Aarav Mehta">
+                  </div>
+                </div>
+                <div class="settings-row">
+                  <div class="settings-label">
+                    <div class="settings-field-name">Email</div>
+                  </div>
+                  <div class="settings-control">
+                    <input type="email" class="text-input" value="aarav.mehta@servixo.in">
+                  </div>
+                </div>
+                <div class="settings-row">
+                  <div class="settings-label">
+                    <div class="settings-field-name">Change Password</div>
+                  </div>
+                  <div class="settings-control">
+                    <button class="btn btn-ghost btn-sm demo-btn" onclick="RIOS.toast('Password reset email sent','info')">
+                      Send Reset Link
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <button class="btn btn-primary btn-sm demo-btn" onclick="RIOS.toast('Account details updated','success')" style="margin-top:16px">
+                <i class="fas fa-save"></i> Save Changes
+              </button>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Right Column -->
+        <div class="profile-col-side">
+
+          <!-- Notifications -->
+          <div class="profile-card card">
+            <div class="profile-card-header">
+              <div class="profile-card-title">Notifications <span class="badge badge-critical" style="font-size:10px;margin-left:6px">3</span></div>
+              <button class="btn btn-ghost btn-sm" onclick="markAllRead()">Mark All Read</button>
+            </div>
+            <div id="notif-list" class="notif-list"></div>
+          </div>
+
+          <!-- Saved Opportunities -->
+          <div class="profile-card card">
+            <div class="profile-card-header">
+              <div class="profile-card-title">Saved Opportunities</div>
+              <a href="opportunities.html" class="btn btn-ghost btn-sm">View All</a>
+            </div>
+            <div id="saved-opps-list" class="saved-opps-list"></div>
+          </div>
+
+          <!-- Saved Reports -->
+          <div class="profile-card card">
+            <div class="profile-card-header">
+              <div class="profile-card-title">Saved Reports</div>
+              <a href="reports.html" class="btn btn-ghost btn-sm">View All</a>
+            </div>
+            <div id="saved-reports-list" class="saved-reports-list"></div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </main>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/profile.js"></script>
+</body>
+</html>

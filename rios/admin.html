@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' cdn.jsdelivr.net cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' fonts.googleapis.com cdnjs.cloudflare.com; font-src 'self' fonts.gstatic.com cdnjs.cloudflare.com; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
+  <title>Admin Panel — RIOS</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-icon"><i class="fas fa-satellite-dish"></i></div>
+      <div class="logo-text">
+        <div class="logo-name">RIOS</div>
+        <div class="logo-sub">Servixo Intelligence</div>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section-label">INTELLIGENCE</div>
+      <a href="dashboard.html" class="nav-item"><i class="fas fa-th-large"></i><span>Dashboard</span></a>
+      <a href="signals.html" class="nav-item"><i class="fas fa-satellite-dish"></i><span>Signal Library</span></a>
+      <a href="opportunities.html" class="nav-item"><i class="fas fa-crosshairs"></i><span>Opportunity Board</span></a>
+      <div class="nav-section-label">REPORTS</div>
+      <a href="reports.html" class="nav-item"><i class="fas fa-file-alt"></i><span>Reports Center</span></a>
+      <div class="nav-section-label">MARKETPLACE</div>
+      <a href="marketplace.html" class="nav-item"><i class="fas fa-store"></i><span>Marketplace</span></a>
+      <div class="nav-section-label">SYSTEM</div>
+      <a href="admin.html" class="nav-item"><i class="fas fa-sliders-h"></i><span>Admin Panel</span></a>
+      <a href="profile.html" class="nav-item"><i class="fas fa-user-circle"></i><span>Profile</span></a>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="sidebar-chain">
+        <div class="chain-node"><span class="chain-label">SIG</span><span data-chain="sig" class="chain-val">—</span></div>
+        <span class="chain-arr">▸</span>
+        <div class="chain-node"><span class="chain-label">OPP</span><span data-chain="opp" class="chain-val">—</span></div>
+        <span class="chain-arr">▸</span>
+        <div class="chain-node"><span class="chain-label">₹</span><span data-chain="pipe" class="chain-val">—</span></div>
+      </div>
+      <div class="sidebar-status">
+        <div class="status-dot"></div>
+        <span>Intelligence Feed Active</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Wrapper -->
+  <div class="main-wrapper">
+
+    <!-- Topbar -->
+    <header class="topbar">
+      <button class="sidebar-toggle" id="sidebar-toggle">
+        <i class="fas fa-bars"></i>
+      </button>
+      <div class="topbar-breadcrumb">
+        <span class="topbar-section">RIOS</span>
+        <i class="fas fa-chevron-right" style="font-size:10px"></i>
+        <span>Admin Panel</span>
+      </div>
+      <div class="topbar-actions">
+        <button class="topbar-btn" title="Search (Ctrl+K)" onclick="RIOS.openSearch()">
+          <i class="fas fa-search"></i>
+        </button>
+        <button class="topbar-btn" onclick="RIOS.openNotifPanel()">
+          <i class="fas fa-bell"></i>
+          <span class="topbar-btn-badge">3</span>
+        </button>
+        <div class="topbar-user">
+          <div class="topbar-avatar">AM</div>
+          <div class="topbar-user-info">
+            <div class="topbar-user-name">Aarav Mehta</div>
+            <div class="topbar-user-role">Chief Intelligence Officer</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Page Content -->
+    <main class="page-content">
+
+      <!-- Page Header -->
+      <div class="page-header">
+        <div>
+          <div class="page-title">Admin Panel</div>
+          <div class="page-subtitle">System configuration, user management, and data administration</div>
+        </div>
+      </div>
+
+      <!-- System Stats -->
+      <div class="admin-stats-row">
+        <div class="admin-stat-card">
+          <div class="admin-stat-icon users"><i class="fas fa-users"></i></div>
+          <div class="admin-stat-body">
+            <div class="admin-stat-value" id="admin-users-count">—</div>
+            <div class="admin-stat-label">Total Users</div>
+          </div>
+        </div>
+        <div class="admin-stat-card">
+          <div class="admin-stat-icon signals"><i class="fas fa-satellite-dish"></i></div>
+          <div class="admin-stat-body">
+            <div class="admin-stat-value" id="admin-signals-count">—</div>
+            <div class="admin-stat-label">Active Signals</div>
+          </div>
+        </div>
+        <div class="admin-stat-card">
+          <div class="admin-stat-icon opps"><i class="fas fa-crosshairs"></i></div>
+          <div class="admin-stat-body">
+            <div class="admin-stat-value" id="admin-opps-count">—</div>
+            <div class="admin-stat-label">Opportunities</div>
+          </div>
+        </div>
+        <div class="admin-stat-card">
+          <div class="admin-stat-icon reports"><i class="fas fa-file-alt"></i></div>
+          <div class="admin-stat-body">
+            <div class="admin-stat-value" id="admin-reports-count">—</div>
+            <div class="admin-stat-label">Reports</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Admin Tabs -->
+      <div class="admin-tabs">
+        <button class="admin-tab active" data-panel="users">
+          <i class="fas fa-users"></i> Users
+        </button>
+        <button class="admin-tab" data-panel="signals">
+          <i class="fas fa-satellite-dish"></i> Signals
+        </button>
+        <button class="admin-tab" data-panel="opportunities">
+          <i class="fas fa-crosshairs"></i> Opportunities
+        </button>
+        <button class="admin-tab" data-panel="reports">
+          <i class="fas fa-file-alt"></i> Reports
+        </button>
+        <button class="admin-tab" data-panel="settings">
+          <i class="fas fa-sliders-h"></i> Settings
+        </button>
+        <button class="admin-tab" data-panel="activity">
+          <i class="fas fa-history"></i> Activity Log
+        </button>
+      </div>
+
+      <!-- Panel: Users -->
+      <div class="admin-panel active" id="panel-users">
+        <div class="card" style="padding:0">
+          <div class="card-header" style="padding:20px 24px 16px">
+            <div class="card-title">User Management</div>
+            <button class="btn btn-primary btn-sm demo-btn" onclick="RIOS.toast('User invite — coming soon','info')">
+              <i class="fas fa-user-plus"></i> Invite User
+            </button>
+          </div>
+          <div class="table-wrapper">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>User</th>
+                  <th>Role</th>
+                  <th>Access Level</th>
+                  <th>Status</th>
+                  <th>Last Login</th>
+                  <th style="width:80px">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="users-table-body">
+                <tr><td colspan="6" style="text-align:center;padding:40px;color:var(--text-muted)">
+                  <i class="fas fa-spinner fa-spin"></i> Loading users…
+                </td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel: Signals -->
+      <div class="admin-panel" id="panel-signals">
+        <div class="card" style="padding:0">
+          <div class="card-header" style="padding:20px 24px 16px">
+            <div class="card-title">Signal Administration</div>
+            <button class="btn btn-primary btn-sm demo-btn" onclick="RIOS.toast('Signal ingestion — coming soon','info')">
+              <i class="fas fa-plus"></i> Add Signal
+            </button>
+          </div>
+          <div class="table-wrapper">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th style="width:80px">ID</th>
+                  <th>Title</th>
+                  <th>Category</th>
+                  <th>Severity</th>
+                  <th>Confidence</th>
+                  <th>Status</th>
+                  <th style="width:60px">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="signals-admin-body">
+                <tr><td colspan="7" style="text-align:center;padding:40px;color:var(--text-muted)">
+                  <i class="fas fa-spinner fa-spin"></i> Loading signals…
+                </td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel: Opportunities -->
+      <div class="admin-panel" id="panel-opportunities">
+        <div class="card" style="padding:0">
+          <div class="card-header" style="padding:20px 24px 16px">
+            <div class="card-title">Opportunity Administration</div>
+          </div>
+          <div class="table-wrapper">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th style="width:80px">ID</th>
+                  <th>Name</th>
+                  <th>Industry</th>
+                  <th>Score</th>
+                  <th>Pipeline</th>
+                  <th>Status</th>
+                  <th style="width:60px">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="opps-admin-body">
+                <tr><td colspan="7" style="text-align:center;padding:40px;color:var(--text-muted)">
+                  <i class="fas fa-spinner fa-spin"></i> Loading opportunities…
+                </td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel: Reports -->
+      <div class="admin-panel" id="panel-reports">
+        <div class="card" style="padding:0">
+          <div class="card-header" style="padding:20px 24px 16px">
+            <div class="card-title">Report Administration</div>
+          </div>
+          <div class="table-wrapper">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th style="width:80px">ID</th>
+                  <th>Report Name</th>
+                  <th>Type</th>
+                  <th>Author</th>
+                  <th>Status</th>
+                  <th>Created</th>
+                  <th style="width:60px">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="reports-admin-body">
+                <tr><td colspan="7" style="text-align:center;padding:40px;color:var(--text-muted)">
+                  <i class="fas fa-spinner fa-spin"></i> Loading reports…
+                </td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel: Settings -->
+      <div class="admin-panel" id="panel-settings">
+        <div class="settings-grid">
+
+          <div class="card">
+            <div class="card-header"><div class="card-title">Intelligence Parameters</div></div>
+            <div class="settings-form">
+              <div class="settings-row">
+                <div class="settings-label">
+                  <div class="settings-field-name">Minimum Confidence Threshold</div>
+                  <div class="settings-field-desc">Signals below this threshold are suppressed from the feed</div>
+                </div>
+                <div class="settings-control">
+                  <input type="range" min="50" max="95" value="75" class="range-input">
+                  <span class="range-value">75</span><span style="color:var(--text-muted);margin-left:2px">%</span>
+                </div>
+              </div>
+              <div class="settings-row">
+                <div class="settings-label">
+                  <div class="settings-field-name">Pipeline Minimum Value (₹ Cr)</div>
+                  <div class="settings-field-desc">Opportunities below this pipeline value are hidden by default</div>
+                </div>
+                <div class="settings-control">
+                  <input type="range" min="1" max="50" value="10" class="range-input">
+                  <span class="range-value">10</span>
+                </div>
+              </div>
+              <div class="settings-row">
+                <div class="settings-label">
+                  <div class="settings-field-name">Score Auto-update Interval</div>
+                  <div class="settings-field-desc">How often opportunity scores are recalculated</div>
+                </div>
+                <div class="settings-control">
+                  <select class="filter-select">
+                    <option>Every 6 hours</option>
+                    <option>Daily</option>
+                    <option>Weekly</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header"><div class="card-title">Notification Settings</div></div>
+            <div class="settings-form">
+              <div class="settings-row">
+                <div class="settings-label">
+                  <div class="settings-field-name">Critical Signal Alerts</div>
+                  <div class="settings-field-desc">Notify immediately on Critical severity signals</div>
+                </div>
+                <div class="settings-control">
+                  <label class="toggle-switch">
+                    <input type="checkbox" checked>
+                    <span class="toggle-track"></span>
+                  </label>
+                </div>
+              </div>
+              <div class="settings-row">
+                <div class="settings-label">
+                  <div class="settings-field-name">Score Change Alerts</div>
+                  <div class="settings-field-desc">Notify when an opportunity score changes by ±5 or more</div>
+                </div>
+                <div class="settings-control">
+                  <label class="toggle-switch">
+                    <input type="checkbox" checked>
+                    <span class="toggle-track"></span>
+                  </label>
+                </div>
+              </div>
+              <div class="settings-row">
+                <div class="settings-label">
+                  <div class="settings-field-name">Weekly Digest</div>
+                  <div class="settings-field-desc">Send weekly pipeline summary to all users</div>
+                </div>
+                <div class="settings-control">
+                  <label class="toggle-switch">
+                    <input type="checkbox">
+                    <span class="toggle-track"></span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div style="margin-top:16px;display:flex;gap:12px">
+          <button class="btn btn-primary demo-btn" onclick="RIOS.toast('Settings saved','success')">
+            <i class="fas fa-save"></i> Save Settings
+          </button>
+          <button class="btn btn-ghost demo-btn" onclick="RIOS.toast('Settings reset to defaults','info')">
+            Reset Defaults
+          </button>
+        </div>
+      </div>
+
+      <!-- Panel: Activity Log -->
+      <div class="admin-panel" id="panel-activity">
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">Activity Log</div>
+            <button class="btn btn-ghost btn-sm demo-btn" onclick="RIOS.toast('Log exported','success')">
+              <i class="fas fa-download"></i> Export
+            </button>
+          </div>
+          <div id="activity-list">
+            <div style="text-align:center;padding:40px;color:var(--text-muted)">
+              <i class="fas fa-spinner fa-spin"></i> Loading activity…
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/admin.js"></script>
+</body>
+</html>

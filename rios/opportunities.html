@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' cdn.jsdelivr.net cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' fonts.googleapis.com cdnjs.cloudflare.com; font-src 'self' fonts.gstatic.com cdnjs.cloudflare.com; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
+  <title>Opportunity Board — RIOS</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-icon"><i class="fas fa-satellite-dish"></i></div>
+      <div class="logo-text">
+        <div class="logo-name">RIOS</div>
+        <div class="logo-sub">Servixo Intelligence</div>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section-label">INTELLIGENCE</div>
+      <a href="dashboard.html" class="nav-item"><i class="fas fa-th-large"></i><span>Dashboard</span></a>
+      <a href="signals.html" class="nav-item"><i class="fas fa-satellite-dish"></i><span>Signal Library</span></a>
+      <a href="opportunities.html" class="nav-item"><i class="fas fa-crosshairs"></i><span>Opportunity Board</span></a>
+      <div class="nav-section-label">REPORTS</div>
+      <a href="reports.html" class="nav-item"><i class="fas fa-file-alt"></i><span>Reports Center</span></a>
+      <div class="nav-section-label">MARKETPLACE</div>
+      <a href="marketplace.html" class="nav-item"><i class="fas fa-store"></i><span>Marketplace</span></a>
+      <div class="nav-section-label">SYSTEM</div>
+      <a href="admin.html" class="nav-item"><i class="fas fa-sliders-h"></i><span>Admin Panel</span></a>
+      <a href="profile.html" class="nav-item"><i class="fas fa-user-circle"></i><span>Profile</span></a>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="sidebar-chain">
+        <div class="chain-node"><span class="chain-label">SIG</span><span data-chain="sig" class="chain-val">—</span></div>
+        <span class="chain-arr">▸</span>
+        <div class="chain-node"><span class="chain-label">OPP</span><span data-chain="opp" class="chain-val">—</span></div>
+        <span class="chain-arr">▸</span>
+        <div class="chain-node"><span class="chain-label">₹</span><span data-chain="pipe" class="chain-val">—</span></div>
+      </div>
+      <div class="sidebar-status">
+        <div class="status-dot"></div>
+        <span>Intelligence Feed Active</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Wrapper -->
+  <div class="main-wrapper">
+
+    <!-- Topbar -->
+    <header class="topbar">
+      <button class="sidebar-toggle" id="sidebar-toggle">
+        <i class="fas fa-bars"></i>
+      </button>
+      <div class="topbar-breadcrumb">
+        <span class="topbar-section">RIOS</span>
+        <i class="fas fa-chevron-right" style="font-size:10px"></i>
+        <span>Opportunity Board</span>
+      </div>
+      <div class="topbar-actions">
+        <button class="topbar-btn" title="Search (Ctrl+K)" onclick="RIOS.openSearch()">
+          <i class="fas fa-search"></i>
+        </button>
+        <button class="topbar-btn" onclick="RIOS.openNotifPanel()">
+          <i class="fas fa-bell"></i>
+          <span class="topbar-btn-badge">3</span>
+        </button>
+        <div class="topbar-user">
+          <div class="topbar-avatar">AM</div>
+          <div class="topbar-user-info">
+            <div class="topbar-user-name">Aarav Mehta</div>
+            <div class="topbar-user-role">Chief Intelligence Officer</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Page Content -->
+    <main class="page-content">
+
+      <!-- Page Header -->
+      <div class="page-header">
+        <div>
+          <div class="page-title">Opportunity Board</div>
+          <div class="page-subtitle">Revenue opportunities ranked by intelligence score</div>
+        </div>
+        <div class="page-header-actions">
+          <a href="reports.html" class="btn btn-outline btn-sm">
+            <i class="fas fa-file-alt"></i> Generate Report
+          </a>
+        </div>
+      </div>
+
+      <!-- Summary Pills -->
+      <div id="opp-summary-pills" class="summary-pills-row">
+        <div class="summary-pill"><span class="summary-pill-value">—</span> Total Opportunities</div>
+        <div class="summary-pill gold"><span class="summary-pill-value">—</span> Total Pipeline</div>
+        <div class="summary-pill"><span class="summary-pill-value">—</span> Pursue Status</div>
+        <div class="summary-pill"><span class="summary-pill-value">—</span> Avg. Score</div>
+      </div>
+
+      <!-- Toolbar -->
+      <div class="opp-toolbar">
+        <div class="toolbar-left">
+          <div class="search-box">
+            <i class="fas fa-search search-icon"></i>
+            <input type="text" id="opp-search" class="search-input" placeholder="Search opportunities…">
+          </div>
+          <select id="filter-industry" class="filter-select">
+            <option value="all">All Industries</option>
+            <option value="Government">Government</option>
+            <option value="Technology">Technology</option>
+            <option value="Healthcare">Healthcare</option>
+            <option value="Education">Education</option>
+            <option value="Energy">Energy</option>
+            <option value="Manufacturing">Manufacturing</option>
+            <option value="Finance">Finance</option>
+            <option value="Defence">Defence</option>
+          </select>
+          <select id="filter-region" class="filter-select">
+            <option value="all">All Regions</option>
+            <option value="Pan-India">Pan-India</option>
+            <option value="Mumbai">Mumbai</option>
+            <option value="Bangalore">Bangalore</option>
+            <option value="Delhi">Delhi</option>
+          </select>
+          <select id="filter-status" class="filter-select">
+            <option value="all">All Statuses</option>
+            <option value="Pursue">Pursue</option>
+            <option value="High Priority">High Priority</option>
+            <option value="Monitor">Monitor</option>
+            <option value="Ignore">Ignore</option>
+          </select>
+        </div>
+        <div class="toolbar-right">
+          <div class="view-toggle">
+            <button class="view-btn active" data-view="table" title="Table View">
+              <i class="fas fa-table"></i>
+            </button>
+            <button class="view-btn" data-view="kanban" title="Kanban View">
+              <i class="fas fa-columns"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Table View -->
+      <div id="opp-table-view">
+        <div class="card" style="padding:0">
+          <div class="table-wrapper">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Opportunity</th>
+                  <th>Type</th>
+                  <th>Industry</th>
+                  <th>Score</th>
+                  <th>Confidence</th>
+                  <th>Pipeline</th>
+                  <th>Rev. Window</th>
+                  <th>Rec. Service</th>
+                  <th>Status</th>
+                  <th style="width:50px"></th>
+                </tr>
+              </thead>
+              <tbody id="opp-table-body">
+                <tr><td colspan="10" style="text-align:center;padding:40px;color:var(--text-muted)">
+                  <i class="fas fa-spinner fa-spin"></i> Loading opportunities…
+                </td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kanban View -->
+      <div id="opp-kanban-view" class="hidden">
+        <div class="kanban-board">
+
+          <div class="kanban-column">
+            <div class="kanban-column-header pursue">
+              <div class="kanban-column-title"><i class="fas fa-rocket"></i> Pursue</div>
+              <span class="kanban-count badge badge-pursue">0</span>
+            </div>
+            <div class="kanban-cards" id="kanban-pursue"></div>
+          </div>
+
+          <div class="kanban-column">
+            <div class="kanban-column-header high-priority">
+              <div class="kanban-column-title"><i class="fas fa-fire"></i> High Priority</div>
+              <span class="kanban-count badge badge-high-priority">0</span>
+            </div>
+            <div class="kanban-cards" id="kanban-high-priority"></div>
+          </div>
+
+          <div class="kanban-column">
+            <div class="kanban-column-header monitor">
+              <div class="kanban-column-title"><i class="fas fa-eye"></i> Monitor</div>
+              <span class="kanban-count badge badge-monitor">0</span>
+            </div>
+            <div class="kanban-cards" id="kanban-monitor"></div>
+          </div>
+
+          <div class="kanban-column">
+            <div class="kanban-column-header ignore">
+              <div class="kanban-column-title"><i class="fas fa-times-circle"></i> Ignore</div>
+              <span class="kanban-count badge badge-muted">0</span>
+            </div>
+            <div class="kanban-cards" id="kanban-ignore"></div>
+          </div>
+
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/opportunities.js"></script>
+</body>
+</html>

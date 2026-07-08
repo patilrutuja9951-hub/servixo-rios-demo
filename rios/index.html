@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' cdn.jsdelivr.net cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' fonts.googleapis.com cdnjs.cloudflare.com; font-src 'self' fonts.gstatic.com cdnjs.cloudflare.com; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
+  <title>RIOS — Revenue Intelligence Operating System</title>
+  <link rel="stylesheet" href="assets/css/index.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- =====================================================================
+       NAV
+  ====================================================================== -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-mark">
+          <i class="fas fa-satellite-dish"></i>
+        </div>
+        <div class="nav-logo-copy">
+          <span class="nav-logo-name">RIOS</span>
+          <span class="nav-logo-sub">Revenue Intelligence Operating System</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#operating-loop"  class="nav-link">Platform</a></li>
+        <li><a href="#intelligence"     class="nav-link">Intelligence</a></li>
+        <li><a href="#evidence"         class="nav-link">Method</a></li>
+        <li><a href="#servixo"          class="nav-link">Servixo</a></li>
+      </ul>
+
+      <a href="dashboard.html" class="nav-cta">
+        Enter Platform <i class="fas fa-arrow-right"></i>
+      </a>
+
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+    <div class="nav-mobile" id="nav-mobile">
+      <a href="#operating-loop" class="nav-mobile-link">Platform</a>
+      <a href="#intelligence"    class="nav-mobile-link">Intelligence</a>
+      <a href="#evidence"        class="nav-mobile-link">Method</a>
+      <a href="#servixo"         class="nav-mobile-link">Servixo</a>
+      <a href="dashboard.html"   class="nav-cta nav-mobile-cta">Enter Platform <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </nav>
+
+
+  <!-- =====================================================================
+       HERO
+  ====================================================================== -->
+  <section class="hero" id="hero">
+
+    <div class="hero-grid"></div>
+    <div class="hero-scanline"></div>
+
+    <div class="wrap hero-inner">
+
+      <!-- Left: Copy -->
+      <div class="hero-copy">
+        <div class="hero-eyebrow">
+          <span class="sys-dot"></span>
+          <span class="sys-label">REVENUE INTELLIGENCE OPERATING SYSTEM</span>
+          <span class="sys-ver">V 1.1</span>
+        </div>
+
+        <h1 class="hero-headline">
+          Turn market signals into<br>
+          <em>boardroom-ready</em><br>
+          revenue opportunities.
+        </h1>
+
+        <p class="hero-sub">
+          RIOS detects regulatory, AI, cyber, technology, infrastructure and market events that create measurable spending requirements. Every signal is scored, ranked, forecasted and transformed into executive-ready intelligence.
+        </p>
+
+        <div class="hero-actions">
+          <a href="dashboard.html" class="btn btn-primary">
+            Enter Platform <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#sample-intelligence" class="btn btn-ghost scroll-link">
+            View Sample Intelligence
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: System Init Panel -->
+      <div class="hero-panel">
+        <div class="panel-header">
+          <div class="panel-status">
+            <span class="panel-dot active"></span>
+            <span class="panel-title">RIOS SYSTEM STATUS</span>
+          </div>
+          <span class="panel-time" id="panel-time">—</span>
+        </div>
+
+        <div class="panel-body">
+
+          <div class="panel-row" id="pr-signals">
+            <span class="panel-row-label">Signal Engine</span>
+            <div class="panel-row-right">
+              <span class="panel-row-val" id="pv-signals">—</span>
+              <span class="panel-badge active">ACTIVE</span>
+            </div>
+          </div>
+
+          <div class="panel-row" id="pr-opps">
+            <span class="panel-row-label">Opportunity Engine</span>
+            <div class="panel-row-right">
+              <span class="panel-row-val" id="pv-opps">—</span>
+              <span class="panel-badge active">ACTIVE</span>
+            </div>
+          </div>
+
+          <div class="panel-row" id="pr-pipe">
+            <span class="panel-row-label">Revenue Pipeline</span>
+            <div class="panel-row-right">
+              <span class="panel-row-val gold" id="pv-pipe">—</span>
+              <span class="panel-badge active">ACTIVE</span>
+            </div>
+          </div>
+
+          <div class="panel-row" id="pr-conf">
+            <span class="panel-row-label">Avg Confidence Score</span>
+            <div class="panel-row-right">
+              <span class="panel-row-val" id="pv-conf">—</span>
+              <span class="panel-badge active">ACTIVE</span>
+            </div>
+          </div>
+
+          <div class="panel-row" id="pr-reports">
+            <span class="panel-row-label">Intelligence Reports</span>
+            <div class="panel-row-right">
+              <span class="panel-row-val" id="pv-reports">—</span>
+              <span class="panel-badge ready">READY</span>
+            </div>
+          </div>
+
+          <div class="panel-divider"></div>
+
+          <div class="panel-feed" id="panel-feed">
+            <div class="feed-line">
+              <span class="feed-ts">09:14:22</span>
+              <span class="feed-msg">Signal SIG-005 matched BFSI compliance window</span>
+            </div>
+            <div class="feed-line">
+              <span class="feed-ts">09:11:07</span>
+              <span class="feed-msg">OPP-001 score updated → 94/100</span>
+            </div>
+            <div class="feed-line">
+              <span class="feed-ts">09:08:44</span>
+              <span class="feed-msg">REP-002 boardroom brief generated</span>
+            </div>
+            <div class="feed-line highlight">
+              <span class="feed-ts">09:06:19</span>
+              <span class="feed-msg">New Tier 1 signal detected — MeitY circular</span>
+            </div>
+          </div>
+
+          <div class="panel-footer">
+            <span class="panel-feed-label">
+              <i class="fas fa-circle" style="color:#22c55e;font-size:7px"></i>
+              Intelligence feed active
+            </span>
+            <a href="dashboard.html" class="panel-enter">
+              Open Dashboard <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+
+  </section>
+
+
+  <!-- =====================================================================
+       METRICS STRIP
+  ====================================================================== -->
+  <div class="metrics-strip" id="metrics-strip">
+    <div class="wrap metrics-inner">
+
+      <div class="metric-item">
+        <div class="metric-val" data-target="12" data-prefix="" data-suffix=" Signals">—</div>
+        <div class="metric-lbl">Active Signals</div>
+      </div>
+
+      <div class="metric-sep"></div>
+
+      <div class="metric-item">
+        <div class="metric-val" data-target="8" data-prefix="" data-suffix=" Opportunities">—</div>
+        <div class="metric-lbl">Revenue Opportunities</div>
+      </div>
+
+      <div class="metric-sep"></div>
+
+      <div class="metric-item">
+        <div class="metric-val gold" data-target="220" data-prefix="₹" data-suffix=" Cr Pipeline">—</div>
+        <div class="metric-lbl">Confirmed Pipeline</div>
+      </div>
+
+      <div class="metric-sep"></div>
+
+      <div class="metric-item">
+        <div class="metric-val" data-target="89" data-prefix="" data-suffix="% Confidence">—</div>
+        <div class="metric-lbl">Average Confidence</div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- =====================================================================
+       OPERATING LOOP
+  ====================================================================== -->
+  <section class="section" id="operating-loop">
+    <div class="wrap">
+
+      <div class="section-header reveal">
+        <div class="eyebrow">THE OPERATING LOOP</div>
+        <h2 class="section-title">From Signal to Revenue</h2>
+        <p class="section-desc">
+          Five deterministic stages. Every opportunity RIOS generates follows the same intelligence methodology from detection to board recommendation.
+        </p>
+      </div>
+
+      <div class="loop-track reveal">
+
+        <div class="loop-step">
+          <div class="loop-num">01</div>
+          <div class="loop-icon"><i class="fas fa-broadcast-tower"></i></div>
+          <div class="loop-label">Signal</div>
+          <div class="loop-desc">External event detected</div>
+          <ul class="loop-examples">
+            <li>Policy change</li>
+            <li>Cyber regulation</li>
+            <li>AI compliance law</li>
+            <li>Gov. funding</li>
+            <li>Infrastructure</li>
+          </ul>
+        </div>
+
+        <div class="loop-connector">
+          <div class="loop-line"></div>
+          <i class="fas fa-chevron-right loop-arrow"></i>
+        </div>
+
+        <div class="loop-step">
+          <div class="loop-num">02</div>
+          <div class="loop-icon"><i class="fas fa-crosshairs"></i></div>
+          <div class="loop-label">Opportunity</div>
+          <div class="loop-desc">Commercial relevance calculated</div>
+          <ul class="loop-examples">
+            <li>Spend requirement</li>
+            <li>RIOS score 0–100</li>
+            <li>Industry mapped</li>
+            <li>Decision-makers</li>
+            <li>Entry strategy</li>
+          </ul>
+        </div>
+
+        <div class="loop-connector">
+          <div class="loop-line"></div>
+          <i class="fas fa-chevron-right loop-arrow"></i>
+        </div>
+
+        <div class="loop-step">
+          <div class="loop-num">03</div>
+          <div class="loop-icon"><i class="fas fa-chess-knight"></i></div>
+          <div class="loop-label">Deal</div>
+          <div class="loop-desc">Recommended pursuit strategy</div>
+          <ul class="loop-examples">
+            <li>Tier classification</li>
+            <li>Executive actions</li>
+            <li>Risk factors</li>
+            <li>Engagement model</li>
+            <li>Timeline</li>
+          </ul>
+        </div>
+
+        <div class="loop-connector">
+          <div class="loop-line"></div>
+          <i class="fas fa-chevron-right loop-arrow"></i>
+        </div>
+
+        <div class="loop-step">
+          <div class="loop-num">04</div>
+          <div class="loop-icon"><i class="fas fa-chart-area"></i></div>
+          <div class="loop-label">Pipeline</div>
+          <div class="loop-desc">Revenue potential quantified</div>
+          <ul class="loop-examples">
+            <li>Pipeline value</li>
+            <li>Confidence interval</li>
+            <li>Revenue window</li>
+            <li>Market sizing</li>
+            <li>Forecast model</li>
+          </ul>
+        </div>
+
+        <div class="loop-connector">
+          <div class="loop-line"></div>
+          <i class="fas fa-chevron-right loop-arrow"></i>
+        </div>
+
+        <div class="loop-step accent">
+          <div class="loop-num gold">05</div>
+          <div class="loop-icon gold"><i class="fas fa-file-contract"></i></div>
+          <div class="loop-label gold">Revenue</div>
+          <div class="loop-desc">Boardroom recommendation generated</div>
+          <ul class="loop-examples">
+            <li>Intelligence report</li>
+            <li>PDF boardroom brief</li>
+            <li>Servixo solution</li>
+            <li>Advisory booking</li>
+            <li>Revenue confirmed</li>
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =====================================================================
+       INTELLIGENCE ENGINES
+  ====================================================================== -->
+  <section class="section section-alt" id="intelligence">
+    <div class="wrap">
+
+      <div class="section-header reveal">
+        <div class="eyebrow">INTELLIGENCE ENGINES</div>
+        <h2 class="section-title">Four Engines. One Operating System.</h2>
+        <p class="section-desc">
+          RIOS runs four dedicated intelligence engines simultaneously — each converting raw market data into actionable executive output.
+        </p>
+      </div>
+
+      <div class="engines-grid">
+
+        <div class="engine-card reveal">
+          <div class="engine-num">01</div>
+          <div class="engine-header">
+            <div class="engine-icon blue">
+              <i class="fas fa-broadcast-tower"></i>
+            </div>
+            <div class="engine-badge blue">Signal Engine</div>
+          </div>
+          <h3 class="engine-title">Detect Spend-Creating Signals</h3>
+          <p class="engine-desc">
+            Monitor regulatory, technology, AI, cyber, industry and funding events across 12 active signal categories. Every signal must be tagged, sourced, and tiered before entering the opportunity pipeline.
+          </p>
+          <div class="engine-stats">
+            <div class="engine-stat">
+              <div class="engine-stat-val" id="es-signals">12</div>
+              <div class="engine-stat-lbl">Active Signals</div>
+            </div>
+            <div class="engine-stat">
+              <div class="engine-stat-val">6</div>
+              <div class="engine-stat-lbl">Categories</div>
+            </div>
+            <div class="engine-stat">
+              <div class="engine-stat-val">3</div>
+              <div class="engine-stat-lbl">Evidence Tiers</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="engine-card reveal">
+          <div class="engine-num">02</div>
+          <div class="engine-header">
+            <div class="engine-icon gold">
+              <i class="fas fa-crosshairs"></i>
+            </div>
+            <div class="engine-badge gold">Opportunity Engine</div>
+          </div>
+          <h3 class="engine-title">Score &amp; Rank Opportunities</h3>
+          <p class="engine-desc">
+            Convert signals into ranked commercial opportunities. Each opportunity is scored across 6 factors: Revenue Potential, Market Urgency, Strategic Alignment, Evidence Strength, Probability, and Confidence.
+          </p>
+          <div class="engine-stats">
+            <div class="engine-stat">
+              <div class="engine-stat-val" id="es-opps">8</div>
+              <div class="engine-stat-lbl">Opportunities</div>
+            </div>
+            <div class="engine-stat">
+              <div class="engine-stat-val">6</div>
+              <div class="engine-stat-lbl">Score Factors</div>
+            </div>
+            <div class="engine-stat">
+              <div class="engine-stat-val">0–100</div>
+              <div class="engine-stat-lbl">Score Range</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="engine-card reveal">
+          <div class="engine-num">03</div>
+          <div class="engine-header">
+            <div class="engine-icon green">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <div class="engine-badge green">Revenue Engine</div>
+          </div>
+          <h3 class="engine-title">Forecast Revenue Impact</h3>
+          <p class="engine-desc">
+            Estimate pipeline potential and expected revenue outcomes. Every opportunity is quantified with a rupee value, confidence interval, revenue window, and market size — converting intelligence into a strategic revenue forecast.
+          </p>
+          <div class="engine-stats">
+            <div class="engine-stat">
+              <div class="engine-stat-val gold" id="es-pipe">₹220 Cr</div>
+              <div class="engine-stat-lbl">Total Pipeline</div>
+            </div>
+            <div class="engine-stat">
+              <div class="engine-stat-val">₹124.3 Cr</div>
+              <div class="engine-stat-lbl">FY26 Forecast</div>
+            </div>
+            <div class="engine-stat">
+              <div class="engine-stat-val" id="es-conf">89%</div>
+              <div class="engine-stat-lbl">Avg Confidence</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="engine-card reveal">
+          <div class="engine-num">04</div>
+          <div class="engine-header">
+            <div class="engine-icon purple">
+              <i class="fas fa-file-contract"></i>
+            </div>
+            <div class="engine-badge purple">Boardroom Engine</div>
+          </div>
+          <h3 class="engine-title">Produce Executive Reports</h3>
+          <p class="engine-desc">
+            Generate boardroom-ready intelligence documents. Every report includes signal analysis, market intelligence, risk assessment, strategic recommendations, and a Servixo solution recommendation — downloadable as a professional PDF briefing.
+          </p>
+          <div class="engine-stats">
+            <div class="engine-stat">
+              <div class="engine-stat-val" id="es-reports">6</div>
+              <div class="engine-stat-lbl">Reports Ready</div>
+            </div>
+            <div class="engine-stat">
+              <div class="engine-stat-val">PDF</div>
+              <div class="engine-stat-lbl">Export Format</div>
+            </div>
+            <div class="engine-stat">
+              <div class="engine-stat-val">7</div>
+              <div class="engine-stat-lbl">Report Sections</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =====================================================================
+       EVIDENCE FRAMEWORK
+  ====================================================================== -->
+  <section class="section" id="evidence">
+    <div class="wrap">
+
+      <div class="section-header reveal">
+        <div class="eyebrow">EVIDENCE FRAMEWORK</div>
+        <h2 class="section-title">Every Opportunity Must Be Defensible</h2>
+        <p class="section-desc">
+          RIOS does not generate speculative intelligence. Every signal must reference a source. Every opportunity must pass a 6-factor scoring model before entering the pipeline.
+        </p>
+      </div>
+
+      <div class="evidence-layout">
+
+        <!-- Left: 6-Factor Scoring -->
+        <div class="evidence-block reveal">
+          <div class="evidence-block-label">6 FACTOR SCORING</div>
+          <div class="factors-list">
+            <div class="factor">
+              <div class="factor-icon"><i class="fas fa-hand-holding-usd"></i></div>
+              <div class="factor-body">
+                <div class="factor-name">Revenue Potential</div>
+                <div class="factor-desc">Quantified spend requirement derived from the signal event</div>
+              </div>
+              <div class="factor-weight">25%</div>
+            </div>
+            <div class="factor">
+              <div class="factor-icon"><i class="fas fa-bolt"></i></div>
+              <div class="factor-body">
+                <div class="factor-name">Market Urgency</div>
+                <div class="factor-desc">Deadline pressure and compulsion to act within the window</div>
+              </div>
+              <div class="factor-weight">20%</div>
+            </div>
+            <div class="factor">
+              <div class="factor-icon"><i class="fas fa-crosshairs"></i></div>
+              <div class="factor-body">
+                <div class="factor-name">Strategic Alignment</div>
+                <div class="factor-desc">Match between the opportunity and Servixo's delivery capability</div>
+              </div>
+              <div class="factor-weight">20%</div>
+            </div>
+            <div class="factor">
+              <div class="factor-icon"><i class="fas fa-file-alt"></i></div>
+              <div class="factor-body">
+                <div class="factor-name">Evidence Strength</div>
+                <div class="factor-desc">Number and quality of Tier 1, 2, and 3 sources cited</div>
+              </div>
+              <div class="factor-weight">20%</div>
+            </div>
+            <div class="factor">
+              <div class="factor-icon"><i class="fas fa-percentage"></i></div>
+              <div class="factor-body">
+                <div class="factor-name">Probability</div>
+                <div class="factor-desc">Estimated probability of converting signal into confirmed revenue</div>
+              </div>
+              <div class="factor-weight">15%</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Evidence Tier System -->
+        <div class="evidence-right">
+
+          <div class="tier-block reveal">
+            <div class="evidence-block-label">TIERED EVIDENCE SYSTEM</div>
+            <div class="tier-row tier-1">
+              <div class="tier-badge">Tier 1</div>
+              <div class="tier-body">
+                <div class="tier-name">Primary Source</div>
+                <div class="tier-desc">Official government gazette, regulatory circular, ministry notification. Confidence weight: highest.</div>
+              </div>
+              <div class="tier-conf">95–99%</div>
+            </div>
+            <div class="tier-row tier-2">
+              <div class="tier-badge">Tier 2</div>
+              <div class="tier-body">
+                <div class="tier-name">Institutional Research</div>
+                <div class="tier-desc">NASSCOM, CII, FICCI, World Bank, RBI reports. Confidence weight: high.</div>
+              </div>
+              <div class="tier-conf">80–94%</div>
+            </div>
+            <div class="tier-row tier-3">
+              <div class="tier-badge">Tier 3</div>
+              <div class="tier-body">
+                <div class="tier-name">Market Intelligence</div>
+                <div class="tier-desc">Industry surveys, analyst reports, market studies. Confidence weight: moderate.</div>
+              </div>
+              <div class="tier-conf">65–79%</div>
+            </div>
+          </div>
+
+          <div class="evidence-stats-row reveal">
+            <div class="ev-stat">
+              <div class="ev-stat-val">100%</div>
+              <div class="ev-stat-lbl">Evidence Tagged</div>
+              <div class="ev-stat-sub">Every signal references a source</div>
+            </div>
+            <div class="ev-stat gold">
+              <div class="ev-stat-val gold">89%</div>
+              <div class="ev-stat-lbl">Avg Confidence</div>
+              <div class="ev-stat-sub">Across all live opportunities</div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =====================================================================
+       SAMPLE INTELLIGENCE
+  ====================================================================== -->
+  <section class="section section-alt" id="sample-intelligence">
+    <div class="wrap">
+
+      <div class="section-header reveal">
+        <div class="eyebrow">SAMPLE INTELLIGENCE</div>
+        <h2 class="section-title">Live Opportunities in the Pipeline</h2>
+        <p class="section-desc">
+          Three of the eight active opportunities currently tracked by RIOS. All scores, pipeline values, and confidence levels are sourced from live demo data.
+        </p>
+      </div>
+
+      <div class="opp-cards reveal">
+
+        <div class="opp-card" onclick="window.location='opportunity-detail.html?id=OPP-005'">
+          <div class="opp-card-top">
+            <div class="opp-rank">
+              <span class="rank-num">#1</span>
+              <span class="rank-lbl">By Score</span>
+            </div>
+            <span class="opp-industry bfsi">BFSI</span>
+          </div>
+          <div class="opp-score-row">
+            <div class="opp-score-ring">
+              <svg viewBox="0 0 56 56" class="ring-svg">
+                <circle cx="28" cy="28" r="24" class="ring-track"/>
+                <circle cx="28" cy="28" r="24" class="ring-fill" style="--pct:0.96" data-pct="0.96"/>
+              </svg>
+              <span class="ring-val">96</span>
+            </div>
+            <div class="opp-score-meta">
+              <div class="opp-name">Cyber Compliance Transformation</div>
+              <div class="opp-signal"><i class="fas fa-satellite-dish"></i> RBI-CERT-In Mandate · SIG-005</div>
+            </div>
+          </div>
+          <div class="opp-metrics">
+            <div class="opp-m">
+              <div class="opp-m-val gold">₹44.3 Cr</div>
+              <div class="opp-m-lbl">Pipeline</div>
+            </div>
+            <div class="opp-m">
+              <div class="opp-m-val">97%</div>
+              <div class="opp-m-lbl">Confidence</div>
+            </div>
+            <div class="opp-m">
+              <div class="opp-m-val">Q4 2026</div>
+              <div class="opp-m-lbl">Window</div>
+            </div>
+          </div>
+          <div class="opp-service">
+            <i class="fas fa-store"></i>
+            Cyber Risk Advisory Sprint
+          </div>
+          <div class="opp-cta">
+            View Intelligence <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+
+        <div class="opp-card featured" onclick="window.location='opportunity-detail.html?id=OPP-001'">
+          <div class="opp-featured-flag">
+            <i class="fas fa-star"></i> Highest Pipeline
+          </div>
+          <div class="opp-card-top">
+            <div class="opp-rank">
+              <span class="rank-num">#2</span>
+              <span class="rank-lbl">By Score</span>
+            </div>
+            <span class="opp-industry gov">Government</span>
+          </div>
+          <div class="opp-score-row">
+            <div class="opp-score-ring">
+              <svg viewBox="0 0 56 56" class="ring-svg">
+                <circle cx="28" cy="28" r="24" class="ring-track"/>
+                <circle cx="28" cy="28" r="24" class="ring-fill" style="--pct:0.94" data-pct="0.94"/>
+              </svg>
+              <span class="ring-val">94</span>
+            </div>
+            <div class="opp-score-meta">
+              <div class="opp-name">National Data Infrastructure Transformation</div>
+              <div class="opp-signal"><i class="fas fa-satellite-dish"></i> MeitY National Data Policy · SIG-001</div>
+            </div>
+          </div>
+          <div class="opp-metrics">
+            <div class="opp-m">
+              <div class="opp-m-val gold">₹38.9 Cr</div>
+              <div class="opp-m-lbl">Pipeline</div>
+            </div>
+            <div class="opp-m">
+              <div class="opp-m-val">95%</div>
+              <div class="opp-m-lbl">Confidence</div>
+            </div>
+            <div class="opp-m">
+              <div class="opp-m-val">Q2 2026</div>
+              <div class="opp-m-lbl">Window</div>
+            </div>
+          </div>
+          <div class="opp-service">
+            <i class="fas fa-store"></i>
+            Govt. Digital Transformation Model
+          </div>
+          <div class="opp-cta">
+            View Intelligence <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+
+        <div class="opp-card" onclick="window.location='opportunity-detail.html?id=OPP-008'">
+          <div class="opp-card-top">
+            <div class="opp-rank">
+              <span class="rank-num">#3</span>
+              <span class="rank-lbl">By Score</span>
+            </div>
+            <span class="opp-industry infra">Infrastructure</span>
+          </div>
+          <div class="opp-score-row">
+            <div class="opp-score-ring">
+              <svg viewBox="0 0 56 56" class="ring-svg">
+                <circle cx="28" cy="28" r="24" class="ring-track"/>
+                <circle cx="28" cy="28" r="24" class="ring-fill" style="--pct:0.93" data-pct="0.93"/>
+              </svg>
+              <span class="ring-val">93</span>
+            </div>
+            <div class="opp-score-meta">
+              <div class="opp-name">Smart City Technology Transformation</div>
+              <div class="opp-signal"><i class="fas fa-satellite-dish"></i> MoHUA Phase II · SIG-009</div>
+            </div>
+          </div>
+          <div class="opp-metrics">
+            <div class="opp-m">
+              <div class="opp-m-val gold">₹35.2 Cr</div>
+              <div class="opp-m-lbl">Pipeline</div>
+            </div>
+            <div class="opp-m">
+              <div class="opp-m-val">94%</div>
+              <div class="opp-m-lbl">Confidence</div>
+            </div>
+            <div class="opp-m">
+              <div class="opp-m-val">Q3 2026</div>
+              <div class="opp-m-lbl">Window</div>
+            </div>
+          </div>
+          <div class="opp-service">
+            <i class="fas fa-store"></i>
+            Infrastructure Strategy Model
+          </div>
+          <div class="opp-cta">
+            View Intelligence <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="opp-explore reveal">
+        <a href="opportunities.html" class="btn btn-outline">
+          Explore All 8 Opportunities <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =====================================================================
+       SERVIXO INTEGRATION
+  ====================================================================== -->
+  <section class="section" id="servixo">
+    <div class="wrap">
+
+      <div class="servixo-inner">
+
+        <div class="servixo-copy reveal">
+          <div class="eyebrow">SERVIXO INTEGRATION</div>
+          <h2 class="section-title">Powered By Servixo Intelligence</h2>
+          <p class="servixo-p">
+            RIOS identifies opportunities. Servixo provides the models, advisory services and execution frameworks required to pursue them.
+          </p>
+          <p class="servixo-p">
+            Every RIOS opportunity is matched to a Servixo Marketplace service — bookable directly within the platform. Intelligence and execution in a single flow.
+          </p>
+          <a href="marketplace.html" class="btn btn-primary" style="margin-top:32px">
+            <i class="fas fa-store"></i>
+            Explore Marketplace
+          </a>
+        </div>
+
+        <div class="servixo-right reveal">
+
+          <div class="flow-chain">
+
+            <div class="flow-node">
+              <div class="flow-icon"><i class="fas fa-broadcast-tower"></i></div>
+              <div class="flow-copy">
+                <div class="flow-label">Signal Detected</div>
+                <div class="flow-sub">Regulatory or market event</div>
+              </div>
+            </div>
+            <div class="flow-arrow"><i class="fas fa-chevron-down"></i></div>
+
+            <div class="flow-node">
+              <div class="flow-icon"><i class="fas fa-crosshairs"></i></div>
+              <div class="flow-copy">
+                <div class="flow-label">Opportunity Scored</div>
+                <div class="flow-sub">RIOS composite score + pipeline</div>
+              </div>
+            </div>
+            <div class="flow-arrow"><i class="fas fa-chevron-down"></i></div>
+
+            <div class="flow-node">
+              <div class="flow-icon"><i class="fas fa-file-contract"></i></div>
+              <div class="flow-copy">
+                <div class="flow-label">Intelligence Report</div>
+                <div class="flow-sub">Boardroom-ready PDF brief</div>
+              </div>
+            </div>
+            <div class="flow-arrow"><i class="fas fa-chevron-down"></i></div>
+
+            <div class="flow-node gold">
+              <div class="flow-icon gold"><i class="fas fa-store"></i></div>
+              <div class="flow-copy">
+                <div class="flow-label">Servixo Solution</div>
+                <div class="flow-sub">Matched advisory service</div>
+              </div>
+            </div>
+            <div class="flow-arrow gold"><i class="fas fa-chevron-down"></i></div>
+
+            <div class="flow-node gold">
+              <div class="flow-icon gold"><i class="fas fa-chart-line"></i></div>
+              <div class="flow-copy">
+                <div class="flow-label">Revenue Outcome</div>
+                <div class="flow-sub">Confirmed engagement booked</div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="signal-service-list">
+            <div class="ss-row">
+              <span class="ss-signal">Cyber Compliance Signal</span>
+              <i class="fas fa-long-arrow-alt-right ss-arrow"></i>
+              <span class="ss-service">Cyber Risk Advisory Sprint</span>
+            </div>
+            <div class="ss-row">
+              <span class="ss-signal">AI Governance Mandate</span>
+              <i class="fas fa-long-arrow-alt-right ss-arrow"></i>
+              <span class="ss-service">AI Governance Strategy Pack</span>
+            </div>
+            <div class="ss-row">
+              <span class="ss-signal">Education Expansion Policy</span>
+              <i class="fas fa-long-arrow-alt-right ss-arrow"></i>
+              <span class="ss-service">Preschool Financial Model</span>
+            </div>
+            <div class="ss-row">
+              <span class="ss-signal">National Data Infrastructure</span>
+              <i class="fas fa-long-arrow-alt-right ss-arrow"></i>
+              <span class="ss-service">Govt. Transformation Model</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =====================================================================
+       ENTER PLATFORM CTA
+  ====================================================================== -->
+  <section class="section enter-section" id="enter-platform">
+    <div class="enter-glow"></div>
+    <div class="wrap">
+      <div class="enter-inner reveal">
+
+        <div class="enter-label">
+          <span class="sys-dot large"></span>
+          Platform Ready · All Systems Active
+        </div>
+
+        <h2 class="enter-headline">
+          Enter The Revenue<br>
+          <span class="gold-text">Intelligence Platform</span>
+        </h2>
+
+        <p class="enter-sub">
+          Access signals, opportunities, forecasts,<br>
+          reports and executive intelligence.
+        </p>
+
+        <a href="dashboard.html" class="btn btn-primary btn-xl">
+          Launch Dashboard <i class="fas fa-arrow-right"></i>
+        </a>
+
+        <div class="enter-links">
+          <a href="signals.html">Signal Library</a>
+          <span class="enter-links-sep">·</span>
+          <a href="opportunities.html">Opportunity Board</a>
+          <span class="enter-links-sep">·</span>
+          <a href="reports.html">Reports Center</a>
+          <span class="enter-links-sep">·</span>
+          <a href="marketplace.html">Marketplace</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================================
+       FOOTER
+  ====================================================================== -->
+  <footer class="footer">
+    <div class="wrap footer-inner">
+
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="footer-logo-mark"><i class="fas fa-satellite-dish"></i></div>
+          <div>
+            <div class="footer-logo-name">RIOS</div>
+            <div class="footer-logo-sub">Servixo Intelligence</div>
+          </div>
+        </div>
+        <p class="footer-brand-desc">
+          Revenue Intelligence Operating System — converting market signals into boardroom-ready executive intelligence.
+        </p>
+        <div class="footer-sys-status">
+          <span class="sys-dot small"></span>
+          Intelligence feed active · Demo environment
+        </div>
+      </div>
+
+      <div class="footer-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="signals.html">Signal Library</a>
+        <a href="opportunities.html">Opportunity Board</a>
+        <a href="reports.html">Reports Center</a>
+        <a href="profile.html">Profile</a>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <div class="wrap footer-bottom-inner">
+        <span>Revenue Intelligence Operating System · Powered by Servixo Intelligence</span>
+        <span>Demo Environment · &copy; 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/index.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "USR-001",
+    "name": "Aarav Mehta",
+    "role": "Chief Intelligence Officer",
+    "email": "aarav.mehta@servixo.in",
+    "location": "Mumbai",
+    "status": "Active",
+    "accessLevel": "Super Admin",
+    "lastLogin": "2026-07-07",
+    "avatar": "AM",
+    "bio": "15+ years in revenue intelligence and strategic advisory. Former McKinsey Partner, IIM Ahmedabad alumnus. Leads the RIOS intelligence operations and Servixo go-to-market intelligence strategy."
+  },
+  {
+    "id": "USR-002",
+    "name": "Priya Sharma",
+    "role": "Revenue Strategy Lead",
+    "email": "priya.sharma@servixo.in",
+    "location": "Bengaluru",
+    "status": "Active",
+    "accessLevel": "Admin",
+    "lastLogin": "2026-07-07",
+    "avatar": "PS",
+    "bio": "Revenue strategy expert specialising in BFSI and Technology sectors. Previously at Bain and Company and Goldman Sachs India. Drives pipeline development and advisory engagement design."
+  },
+  {
+    "id": "USR-003",
+    "name": "Rohan Kulkarni",
+    "role": "Market Intelligence Analyst",
+    "email": "rohan.kulkarni@servixo.in",
+    "location": "Pune",
+    "status": "Active",
+    "accessLevel": "Analyst",
+    "lastLogin": "2026-07-06",
+    "avatar": "RK",
+    "bio": "Specialist in regulatory signal monitoring and opportunity scoring. IIT Bombay graduate with expertise in government policy analysis, BFSI compliance, and market intelligence frameworks."
+  },
+  {
+    "id": "USR-004",
+    "name": "Ananya Iyer",
+    "role": "Industry Research Lead",
+    "email": "ananya.iyer@servixo.in",
+    "location": "Chennai",
+    "status": "Active",
+    "accessLevel": "Editor",
+    "lastLogin": "2026-07-05",
+    "avatar": "AI",
+    "bio": "Industry research specialist covering Healthcare, Education, and Government sectors. Former NASSCOM research lead. Produces boardroom-grade intelligence reports and sector outlooks."
+  },
+  {
+    "id": "USR-005",
+    "name": "Karan Deshmukh",
+    "role": "Executive Advisor",
+    "email": "karan.deshmukh@servixo.in",
+    "location": "Delhi",
+    "status": "Active",
+    "accessLevel": "Admin",
+    "lastLogin": "2026-07-04",
+    "avatar": "KD",
+    "bio": "C-suite advisory specialist with 20 years in strategy consulting. Former Director at Deloitte India. Advises CFOs, Board Committees, and Investors on revenue strategy and market entry intelligence."
+  },
+  {
+    "id": "USR-006",
+    "name": "Neha Verma",
+    "role": "Growth Strategy Consultant",
+    "email": "neha.verma@servixo.in",
+    "location": "Gurugram",
+    "status": "Active",
+    "accessLevel": "Editor",
+    "lastLogin": "2026-07-03",
+    "avatar": "NV",
+    "bio": "Growth strategy and market expansion consultant. Specialises in SME, Manufacturing, and Energy sectors. Former BCG Consultant with expertise in go-to-market strategy for emerging market leaders."
+  }
+]

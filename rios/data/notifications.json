@@ -1,0 +1,74 @@
+[
+  {
+    "id": "NOTIF-001",
+    "type": "signal",
+    "icon": "satellite-dish",
+    "title": "Critical Signal Detected",
+    "text": "Cyber Security Compliance Mandate confidence elevated to 99% — RBI Q4 2026 compliance deadline confirmed",
+    "time": "35 min ago",
+    "timestamp": "2026-06-22T09:25:00",
+    "unread": true,
+    "linkType": "opportunity",
+    "linkId": "OPP-005"
+  },
+  {
+    "id": "NOTIF-002",
+    "type": "opp",
+    "icon": "crosshairs",
+    "title": "Top Opportunity Score Updated",
+    "text": "Cyber Compliance Transformation score increased to 96 — moved to Tier 1 Immediate Action",
+    "time": "1 hour ago",
+    "timestamp": "2026-06-22T09:00:00",
+    "unread": true,
+    "linkType": "opportunity",
+    "linkId": "OPP-005"
+  },
+  {
+    "id": "NOTIF-003",
+    "type": "report",
+    "icon": "file-alt",
+    "title": "Report Ready for Review",
+    "text": "Boardroom Intelligence Report for National Data Infrastructure Transformation is ready",
+    "time": "2 hours ago",
+    "timestamp": "2026-06-22T08:00:00",
+    "unread": true,
+    "linkType": "report",
+    "linkId": "REP-001"
+  },
+  {
+    "id": "NOTIF-004",
+    "type": "forecast",
+    "icon": "chart-line",
+    "title": "Revenue Forecast Updated",
+    "text": "Total pipeline revised upward — Smart City Transformation added ₹35.2 Cr to Q1 2027 forecast",
+    "time": "5 hours ago",
+    "timestamp": "2026-06-22T05:00:00",
+    "unread": false,
+    "linkType": "report",
+    "linkId": "REP-006"
+  },
+  {
+    "id": "NOTIF-005",
+    "type": "priority",
+    "icon": "fire",
+    "title": "Servixo Product Recommendation",
+    "text": "AI Governance Strategy Pack matched to AI Compliance Readiness Program — ₹24.6 Cr pipeline",
+    "time": "Yesterday",
+    "timestamp": "2026-06-21T14:30:00",
+    "unread": false,
+    "linkType": "opportunity",
+    "linkId": "OPP-002"
+  },
+  {
+    "id": "NOTIF-006",
+    "type": "signal",
+    "icon": "satellite-dish",
+    "title": "New Signal — Education Sector",
+    "text": "Digital Education Expansion Mission evidence tier upgraded to Tier 1 — Confidence: 92%",
+    "time": "Yesterday",
+    "timestamp": "2026-06-21T11:00:00",
+    "unread": false,
+    "linkType": "opportunity",
+    "linkId": "OPP-003"
+  }
+]

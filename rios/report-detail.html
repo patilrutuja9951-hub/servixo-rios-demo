@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' cdn.jsdelivr.net cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' fonts.googleapis.com cdnjs.cloudflare.com; font-src 'self' fonts.gstatic.com cdnjs.cloudflare.com; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
+  <title>Report Detail — RIOS</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-icon"><i class="fas fa-satellite-dish"></i></div>
+      <div class="logo-text">
+        <div class="logo-name">RIOS</div>
+        <div class="logo-sub">Servixo Intelligence</div>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section-label">INTELLIGENCE</div>
+      <a href="dashboard.html" class="nav-item"><i class="fas fa-th-large"></i><span>Dashboard</span></a>
+      <a href="signals.html" class="nav-item"><i class="fas fa-satellite-dish"></i><span>Signal Library</span></a>
+      <a href="opportunities.html" class="nav-item"><i class="fas fa-crosshairs"></i><span>Opportunity Board</span></a>
+      <div class="nav-section-label">REPORTS</div>
+      <a href="reports.html" class="nav-item active"><i class="fas fa-file-alt"></i><span>Reports Center</span></a>
+      <div class="nav-section-label">MARKETPLACE</div>
+      <a href="marketplace.html" class="nav-item"><i class="fas fa-store"></i><span>Marketplace</span></a>
+      <div class="nav-section-label">SYSTEM</div>
+      <a href="admin.html" class="nav-item"><i class="fas fa-sliders-h"></i><span>Admin Panel</span></a>
+      <a href="profile.html" class="nav-item"><i class="fas fa-user-circle"></i><span>Profile</span></a>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="sidebar-chain">
+        <div class="chain-node"><span class="chain-label">SIG</span><span data-chain="sig" class="chain-val">—</span></div>
+        <span class="chain-arr">▸</span>
+        <div class="chain-node"><span class="chain-label">OPP</span><span data-chain="opp" class="chain-val">—</span></div>
+        <span class="chain-arr">▸</span>
+        <div class="chain-node"><span class="chain-label">₹</span><span data-chain="pipe" class="chain-val">—</span></div>
+      </div>
+      <div class="sidebar-status">
+        <div class="status-dot"></div>
+        <span>Intelligence Feed Active</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Wrapper -->
+  <div class="main-wrapper">
+
+    <!-- Topbar -->
+    <header class="topbar">
+      <button class="sidebar-toggle" id="sidebar-toggle">
+        <i class="fas fa-bars"></i>
+      </button>
+      <div class="topbar-breadcrumb">
+        <span class="topbar-section">RIOS</span>
+        <i class="fas fa-chevron-right" style="font-size:10px"></i>
+        <a href="reports.html" style="color:var(--text-secondary);text-decoration:none">Reports Center</a>
+        <i class="fas fa-chevron-right" style="font-size:10px"></i>
+        <span id="breadcrumb-name">Report Detail</span>
+      </div>
+      <div class="topbar-actions">
+        <button class="topbar-btn" title="Search (Ctrl+K)" onclick="RIOS.openSearch()">
+          <i class="fas fa-search"></i>
+        </button>
+        <button class="topbar-btn" onclick="RIOS.openNotifPanel()">
+          <i class="fas fa-bell"></i>
+          <span class="topbar-btn-badge">3</span>
+        </button>
+        <div class="topbar-user">
+          <div class="topbar-avatar">AM</div>
+          <div class="topbar-user-info">
+            <div class="topbar-user-name">Aarav Mehta</div>
+            <div class="topbar-user-role">Chief Intelligence Officer</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Page Content -->
+    <main class="page-content" id="report-content">
+      <div style="text-align:center;padding:80px 20px;color:var(--text-muted)">
+        <i class="fas fa-spinner fa-spin" style="font-size:32px;margin-bottom:16px;display:block"></i>
+        Loading report…
+      </div>
+    </main>
+
+  </div>
+
+  <script src="assets/js/app.js"></script>
+  <script>
+  document.addEventListener('DOMContentLoaded', async () => {
+    const id = RIOS.getParam('id');
+    const [allReports, allOpps, allServices] = await Promise.all([
+      RIOS.reports(),
+      RIOS.opportunities(),
+      RIOS.services()
+    ]);
+    const rep = allReports && allReports.find(r => r.id === id);
+
+    if (!rep) {
+      document.getElementById('report-content').innerHTML = `
+        <div style="text-align:center;padding:80px 20px">
+          <div style="font-size:48px;margin-bottom:16px;opacity:0.3"><i class="fas fa-file-alt"></i></div>
+          <div style="font-size:18px;color:var(--text-secondary);margin-bottom:8px">Report not found</div>
+          <a href="reports.html" class="btn btn-outline btn-sm">Back to Reports</a>
+        </div>`;
+      return;
+    }
+
+    document.getElementById('breadcrumb-name').textContent = rep.name;
+    document.title = rep.name + ' — RIOS';
+
+    const s = rep.sections || {};
+    const isSaved = RIOS.isItemSaved('report', rep.id);
+    const linkedOpp = allOpps && allOpps.find(o => o.id === rep.opportunityId);
+    const service = allServices && allServices.find(sv => sv.linkedOpportunity === rep.opportunityId);
+
+    const findingsHtml = (rep.keyFindings || []).map(f => `
+      <li class="key-finding-item">
+        <i class="fas fa-check-circle" style="color:var(--gold);margin-right:10px;flex-shrink:0"></i>
+        <span>${f}</span>
+      </li>`).join('');
+
+    const sectionHtml = (title, icon, content) => content ? `
+      <div class="report-section">
+        <div class="report-section-title"><i class="fas fa-${icon}"></i> ${title}</div>
+        <div class="report-section-body">${content}</div>
+      </div>` : '';
+
+    const serviceHtml = service ? `
+      <div class="card recommended-service-card">
+        <div class="rec-service-header">
+          <div>
+            <div class="rec-service-label"><i class="fas fa-store"></i> Recommended Servixo Solution</div>
+            <div class="rec-service-name">${service.name}</div>
+          </div>
+          <div class="rec-service-price">${service.price}</div>
+        </div>
+        <div class="rec-service-desc">${service.description}</div>
+        ${service.outcomes && service.outcomes.length ? `
+        <div class="rec-service-outcomes">
+          <div class="rec-service-outcomes-label">What You Get</div>
+          <div class="rec-service-outcomes-grid">
+            ${service.outcomes.map(o => `
+              <div class="rec-service-outcome">
+                <i class="fas fa-check-circle"></i>
+                <span>${o}</span>
+              </div>`).join('')}
+          </div>
+        </div>` : ''}
+        <div class="rec-service-meta">
+          <div class="rec-service-meta-item">
+            <i class="fas fa-truck"></i>
+            <span>${service.deliveryTimeline}</span>
+          </div>
+          <div class="rec-service-meta-item">
+            <i class="fas fa-handshake"></i>
+            <span>${service.engagementType}</span>
+          </div>
+          <div class="rec-service-meta-item">
+            <i class="fas fa-user-tie"></i>
+            <span>${service.targetBuyer}</span>
+          </div>
+        </div>
+        <div class="rec-service-actions">
+          <a href="marketplace.html" class="btn btn-primary" style="flex:1;justify-content:center">
+            <i class="fas fa-shopping-cart"></i> View in Marketplace
+          </a>
+          <button class="btn btn-outline demo-btn" style="flex:1;justify-content:center"
+                  onclick="RIOS.toast('Advisory call booking opened — our team will reach out within 24 hours','success',4000)">
+            <i class="fas fa-phone-alt"></i> Book Advisory Call
+          </button>
+          <button class="btn btn-ghost demo-btn" style="flex:1;justify-content:center"
+                  onclick="RIOS.toast('Proposal package downloaded','success')">
+            <i class="fas fa-download"></i> Download Proposal
+          </button>
+        </div>
+      </div>` : '';
+
+    const finalRecommendationHtml = `
+      <div class="final-recommendation-banner">
+        <div class="final-rec-icon"><i class="fas fa-chess-king"></i></div>
+        <div class="final-rec-body">
+          <div class="final-rec-label">Final Recommendation</div>
+          <div class="final-rec-text">
+            ${linkedOpp
+              ? `<strong>${linkedOpp.status === 'Pursue' ? 'PURSUE IMMEDIATELY' : linkedOpp.status === 'High Priority' ? 'HIGH PRIORITY ACTION' : 'MONITOR CLOSELY'}</strong> — ${rep.opportunityName} represents ${linkedOpp.status === 'Pursue' || linkedOpp.status === 'High Priority' ? 'a Tier 1 revenue opportunity requiring immediate executive attention' : 'a pipeline opportunity requiring active monitoring'}. ${service ? `Recommended solution: <strong>${service.name}</strong> at ${service.price}.` : ''}`
+              : `This intelligence report provides executive-grade analysis of the ${rep.opportunityName} opportunity. ${s.recommendations ? s.recommendations.split('.')[0] + '.' : ''}`
+            }
+          </div>
+        </div>
+        <div class="final-rec-cta">
+          <button class="btn btn-primary"
+                  onclick="RIOS.downloadPDF(window._currentReport, window._currentOpp, window._currentService)">
+            <i class="fas fa-download"></i> Download PDF
+          </button>
+        </div>
+      </div>`;
+
+    window._currentReport  = rep;
+    window._currentOpp     = linkedOpp;
+    window._currentService = service;
+
+    document.getElementById('report-content').innerHTML = `
+
+      <!-- Page Header -->
+      <div class="page-header">
+        <div>
+          <a href="reports.html" class="btn btn-ghost btn-sm" style="margin-bottom:8px;padding-left:0">
+            <i class="fas fa-arrow-left"></i> Back to Reports
+          </a>
+          <div class="page-title">${rep.name}</div>
+          <div class="page-subtitle">
+            ${RIOS.reportTypeBadge(rep.type)}
+            <span style="margin-left:8px;color:var(--text-muted)">${rep.opportunityName}</span>
+          </div>
+        </div>
+        <div class="page-header-actions">
+          <button class="btn btn-ghost btn-sm demo-btn"
+                  onclick="RIOS.toast('Sharing link copied to clipboard','info')">
+            <i class="fas fa-share-alt"></i> Share
+          </button>
+          <button class="btn btn-primary btn-sm"
+                  onclick="RIOS.downloadPDF(window._currentReport, window._currentOpp, window._currentService)">
+            <i class="fas fa-download"></i> Download PDF
+          </button>
+        </div>
+      </div>
+
+      <!-- Report Layout -->
+      <div class="detail-layout">
+
+        <!-- Report Body -->
+        <div class="detail-main">
+
+          <!-- Report Meta Card -->
+          <div class="card report-meta-hero">
+            <div class="report-meta-grid">
+              <div class="report-meta-item">
+                <div class="report-meta-label">Report Type</div>
+                <div class="report-meta-value">${RIOS.reportTypeBadge(rep.type)}</div>
+              </div>
+              <div class="report-meta-item">
+                <div class="report-meta-label">Pipeline Value</div>
+                <div class="report-meta-value gold" style="font-family:var(--font-mono);font-weight:700;font-size:20px">₹${rep.pipelineValue}</div>
+              </div>
+              <div class="report-meta-item">
+                <div class="report-meta-label">Confidence Level</div>
+                <div class="report-meta-value" style="font-family:var(--font-mono);font-weight:700;font-size:20px">${rep.confidenceLevel}%</div>
+              </div>
+              <div class="report-meta-item">
+                <div class="report-meta-label">Status</div>
+                <div class="report-meta-value">${RIOS.statusBadge(rep.status)}</div>
+              </div>
+              <div class="report-meta-item">
+                <div class="report-meta-label">Created</div>
+                <div class="report-meta-value">${RIOS.fmt.date(rep.createdDate)}</div>
+              </div>
+              <div class="report-meta-item">
+                <div class="report-meta-label">Author</div>
+                <div class="report-meta-value">
+                  <div class="report-author-row" style="margin:0">
+                    <div class="report-author-avatar" style="width:28px;height:28px;font-size:10px">
+                      ${rep.author.split(' ').map(n => n[0]).join('')}
+                    </div>
+                    <div>
+                      <div style="font-weight:600;font-size:13px;color:var(--text-primary)">${rep.author}</div>
+                      <div style="font-size:11px;color:var(--text-muted)">${rep.authorRole}</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Executive Summary -->
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title"><i class="fas fa-star" style="color:var(--gold);margin-right:8px"></i>Executive Summary</div>
+            </div>
+            <div class="report-exec-summary">${rep.executiveSummary || '—'}</div>
+          </div>
+
+          <!-- Key Findings -->
+          ${findingsHtml ? `
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title"><i class="fas fa-lightbulb" style="color:var(--gold);margin-right:8px"></i>Key Findings</div>
+            </div>
+            <ul class="key-findings-list">${findingsHtml}</ul>
+          </div>` : ''}
+
+          <!-- Report Sections -->
+          ${sectionHtml('Signal Overview', 'satellite-dish', s.signalOverview)}
+          ${sectionHtml('Market Intelligence', 'chart-bar', s.marketIntelligence)}
+          ${sectionHtml('Revenue Analysis', 'rupee-sign', s.revenueAnalysis)}
+          ${sectionHtml('Risk Assessment', 'shield-alt', s.riskAssessment)}
+          ${sectionHtml('Strategic Recommendations', 'chess-king', s.recommendations)}
+
+          <!-- Recommended Service -->
+          ${serviceHtml}
+
+          <!-- Final Recommendation -->
+          ${finalRecommendationHtml}
+
+        </div>
+
+        <!-- Sidebar -->
+        <aside class="detail-sidebar">
+
+          <!-- Linked Opportunity -->
+          <div class="card sidebar-card">
+            <div class="sidebar-card-title"><i class="fas fa-crosshairs"></i> Linked Opportunity</div>
+            <div style="color:var(--text-secondary);font-size:13px;line-height:1.5;margin-bottom:8px">${rep.opportunityName}</div>
+            ${linkedOpp ? `
+            <div style="display:flex;align-items:center;gap:8px;margin-bottom:12px">
+              <span class="score-pill ${RIOS.scoreClass(linkedOpp.score)}">${linkedOpp.score}</span>
+              ${RIOS.statusBadge(linkedOpp.status)}
+            </div>` : ''}
+            <a href="opportunity-detail.html?id=${rep.opportunityId}" class="btn btn-outline" style="width:100%;justify-content:center;font-size:12px">
+              <i class="fas fa-arrow-right"></i> View Opportunity
+            </a>
+          </div>
+
+          <!-- Report Stats -->
+          <div class="card sidebar-card">
+            <div class="sidebar-card-title"><i class="fas fa-tachometer-alt"></i> Report Stats</div>
+            <div class="sidebar-metric-list">
+              <div class="sidebar-metric-row">
+                <span class="sidebar-metric-label">Confidence</span>
+                <span class="sidebar-metric-value" style="font-family:var(--font-mono);font-weight:700;color:var(--gold)">${rep.confidenceLevel}%</span>
+              </div>
+              <div class="sidebar-metric-row">
+                <span class="sidebar-metric-label">Pipeline</span>
+                <span class="sidebar-metric-value" style="font-family:var(--font-mono);font-weight:700;color:var(--gold)">₹${rep.pipelineValue}</span>
+              </div>
+              <div class="sidebar-metric-row">
+                <span class="sidebar-metric-label">Type</span>
+                <span class="sidebar-metric-value">${rep.type}</span>
+              </div>
+              <div class="sidebar-metric-row">
+                <span class="sidebar-metric-label">Author</span>
+                <span class="sidebar-metric-value">${rep.author}</span>
+              </div>
+              <div class="sidebar-metric-row">
+                <span class="sidebar-metric-label">Key Findings</span>
+                <span class="sidebar-metric-value">${(rep.keyFindings || []).length}</span>
+              </div>
+              ${rep._generated ? `
+              <div class="sidebar-metric-row">
+                <span class="sidebar-metric-label">Source</span>
+                <span class="sidebar-metric-value" style="color:var(--gold);font-size:11px"><i class="fas fa-magic"></i> Auto-Generated</span>
+              </div>` : ''}
+            </div>
+          </div>
+
+          <!-- Service Sidebar -->
+          ${service ? `
+          <div class="card sidebar-card">
+            <div class="sidebar-card-title"><i class="fas fa-store"></i> Marketplace</div>
+            <div style="padding:4px 0">
+              <div style="font-weight:600;color:var(--text-primary);font-size:12px;margin-bottom:4px">${service.name}</div>
+              <div style="font-family:var(--font-mono);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:12px">${service.price}</div>
+              <a href="marketplace.html" class="btn btn-outline" style="width:100%;justify-content:center;font-size:12px;margin-bottom:8px">
+                <i class="fas fa-shopping-cart"></i> View Product
+              </a>
+              <button class="btn btn-ghost demo-btn" style="width:100%;justify-content:center;font-size:12px"
+                      onclick="RIOS.toast('Advisory call booking opened','success',4000)">
+                <i class="fas fa-phone-alt"></i> Book Advisory Call
+              </button>
+            </div>
+          </div>` : ''}
+
+          <!-- Actions -->
+          <div class="card sidebar-card">
+            <div class="sidebar-card-title"><i class="fas fa-bolt"></i> Actions</div>
+            <div class="sidebar-actions">
+              <button class="btn btn-primary" style="width:100%;justify-content:center;margin-bottom:8px"
+                      onclick="RIOS.downloadPDF(window._currentReport, window._currentOpp, window._currentService)">
+                <i class="fas fa-download"></i> Download PDF
+              </button>
+              <button class="btn btn-outline demo-btn" style="width:100%;justify-content:center;margin-bottom:8px"
+                      onclick="RIOS.toast('Sharing link copied','info')">
+                <i class="fas fa-share-alt"></i> Share Report
+              </button>
+              <button class="btn btn-ghost ${isSaved ? 'saved' : ''}" style="width:100%;justify-content:center"
+                      id="sidebar-save-btn"
+                      onclick="RIOS.toggleSave('report','${rep.id}',this)">
+                <i class="fas fa-bookmark"></i>
+                <span>${isSaved ? 'Saved' : 'Save to Profile'}</span>
+              </button>
+            </div>
+          </div>
+
+        </aside>
+      </div>`;
+  });
+  </script>
+</body>
+</html>

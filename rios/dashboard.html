@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' cdn.jsdelivr.net cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' fonts.googleapis.com cdnjs.cloudflare.com; font-src 'self' fonts.gstatic.com cdnjs.cloudflare.com; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
+  <title>Dashboard — RIOS</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-icon"><i class="fas fa-satellite-dish"></i></div>
+      <div class="logo-text">
+        <div class="logo-name">RIOS</div>
+        <div class="logo-sub">Servixo Intelligence</div>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section-label">INTELLIGENCE</div>
+      <a href="dashboard.html" class="nav-item"><i class="fas fa-th-large"></i><span>Dashboard</span></a>
+      <a href="signals.html" class="nav-item"><i class="fas fa-satellite-dish"></i><span>Signal Library</span></a>
+      <a href="opportunities.html" class="nav-item"><i class="fas fa-crosshairs"></i><span>Opportunity Board</span></a>
+      <div class="nav-section-label">REPORTS</div>
+      <a href="reports.html" class="nav-item"><i class="fas fa-file-alt"></i><span>Reports Center</span></a>
+      <div class="nav-section-label">MARKETPLACE</div>
+      <a href="marketplace.html" class="nav-item"><i class="fas fa-store"></i><span>Marketplace</span></a>
+      <div class="nav-section-label">SYSTEM</div>
+      <a href="admin.html" class="nav-item"><i class="fas fa-sliders-h"></i><span>Admin Panel</span></a>
+      <a href="profile.html" class="nav-item"><i class="fas fa-user-circle"></i><span>Profile</span></a>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="sidebar-chain">
+        <div class="chain-node"><span class="chain-label">SIG</span><span data-chain="sig" class="chain-val">—</span></div>
+        <span class="chain-arr">▸</span>
+        <div class="chain-node"><span class="chain-label">OPP</span><span data-chain="opp" class="chain-val">—</span></div>
+        <span class="chain-arr">▸</span>
+        <div class="chain-node"><span class="chain-label">₹</span><span data-chain="pipe" class="chain-val">—</span></div>
+      </div>
+      <div class="sidebar-status">
+        <div class="status-dot"></div>
+        <span>Intelligence Feed Active</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Wrapper -->
+  <div class="main-wrapper">
+
+    <!-- Topbar -->
+    <header class="topbar">
+      <button class="sidebar-toggle" id="sidebar-toggle">
+        <i class="fas fa-bars"></i>
+      </button>
+      <div class="topbar-breadcrumb">
+        <span class="topbar-section">RIOS</span>
+        <i class="fas fa-chevron-right" style="font-size:10px"></i>
+        <span>Dashboard</span>
+      </div>
+      <div class="topbar-actions">
+        <button class="topbar-btn" title="Search (Ctrl+K)" onclick="RIOS.openSearch()">
+          <i class="fas fa-search"></i>
+        </button>
+        <button class="topbar-btn" onclick="RIOS.openNotifPanel()">
+          <i class="fas fa-bell"></i>
+          <span class="topbar-btn-badge">3</span>
+        </button>
+        <div class="topbar-user">
+          <div class="topbar-avatar">AM</div>
+          <div class="topbar-user-info">
+            <div class="topbar-user-name">Aarav Mehta</div>
+            <div class="topbar-user-role">Chief Intelligence Officer</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Page Content -->
+    <main class="page-content">
+
+      <!-- Page Header -->
+      <div class="page-header">
+        <div>
+          <div class="page-title">Intelligence Dashboard</div>
+          <div class="page-subtitle">Revenue Intelligence Operating System · Servixo Intelligence</div>
+        </div>
+        <div class="page-header-actions">
+          <button class="btn btn-outline btn-sm demo-btn" onclick="RIOS.toast('Refreshing intelligence feed…','info')">
+            <i class="fas fa-sync-alt"></i> Refresh
+          </button>
+          <a href="reports.html" class="btn btn-primary btn-sm">
+            <i class="fas fa-file-alt"></i> Reports Center
+          </a>
+        </div>
+      </div>
+
+      <!-- KPI Cards -->
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-icon gov"><i class="fas fa-satellite-dish"></i></div>
+          <div class="kpi-body">
+            <div class="kpi-label">Active Signals</div>
+            <div class="kpi-value" id="kpi-signals">—</div>
+            <div class="kpi-delta positive"><i class="fas fa-arrow-up"></i> 2 this week</div>
+          </div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-icon compliance"><i class="fas fa-crosshairs"></i></div>
+          <div class="kpi-body">
+            <div class="kpi-label">Opportunities</div>
+            <div class="kpi-value" id="kpi-opportunities">—</div>
+            <div class="kpi-delta positive"><i class="fas fa-arrow-up"></i> 1 new</div>
+          </div>
+        </div>
+        <div class="kpi-card gold-border">
+          <div class="kpi-icon gold-icon"><i class="fas fa-rupee-sign"></i></div>
+          <div class="kpi-body">
+            <div class="kpi-label">Total Pipeline</div>
+            <div class="kpi-value gold" id="kpi-pipeline">—</div>
+            <div class="kpi-delta positive"><i class="fas fa-arrow-up"></i> +12.4%</div>
+          </div>
+        </div>
+        <div class="kpi-card gold-border">
+          <div class="kpi-icon gold-icon"><i class="fas fa-chart-line"></i></div>
+          <div class="kpi-body">
+            <div class="kpi-label">Revenue Forecast</div>
+            <div class="kpi-value gold" id="kpi-revenue">—</div>
+            <div class="kpi-delta" style="color:var(--text-muted)">Annual projection</div>
+          </div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-icon low"><i class="fas fa-shield-alt"></i></div>
+          <div class="kpi-body">
+            <div class="kpi-label">Avg. Confidence</div>
+            <div class="kpi-value" id="kpi-confidence">—</div>
+            <div class="kpi-delta positive"><i class="fas fa-arrow-up"></i> +3pts</div>
+          </div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-icon critical"><i class="fas fa-file-alt"></i></div>
+          <div class="kpi-body">
+            <div class="kpi-label">Reports Generated</div>
+            <div class="kpi-value" id="kpi-reports">—</div>
+            <div class="kpi-delta positive"><i class="fas fa-arrow-up"></i> 2 this month</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Grid: Recommended + Signal Feed -->
+      <div class="dashboard-main-grid">
+
+        <!-- Top Recommendation -->
+        <div class="card" style="padding:0;overflow:hidden">
+          <div class="card-header" style="padding:20px 24px 16px">
+            <div class="card-title"><i class="fas fa-star" style="color:var(--gold);margin-right:8px"></i>Top Recommendation</div>
+          </div>
+          <div id="rec-opp-card" style="padding:0 24px 24px">
+            <div style="height:200px;display:flex;align-items:center;justify-content:center;color:var(--text-muted)">
+              <i class="fas fa-spinner fa-spin" style="margin-right:8px"></i> Loading…
+            </div>
+          </div>
+        </div>
+
+        <!-- Signal Feed -->
+        <div class="card" style="padding:0;overflow:hidden">
+          <div class="card-header" style="padding:20px 24px 16px">
+            <div class="card-title"><i class="fas fa-rss" style="color:var(--gold);margin-right:8px"></i>Latest Signals</div>
+            <a href="signals.html" class="btn btn-ghost btn-sm">View All <i class="fas fa-arrow-right"></i></a>
+          </div>
+          <div id="signal-feed" style="padding:0 0 8px">
+            <div style="padding:40px;text-align:center;color:var(--text-muted)">
+              <i class="fas fa-spinner fa-spin"></i> Loading signals…
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Charts Row 1 -->
+      <div class="charts-grid">
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">Pipeline by Industry</div>
+          </div>
+          <div class="chart-container" style="height:260px">
+            <canvas id="pipeline-chart"></canvas>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">Revenue Forecast Scenarios</div>
+            <div class="card-subtitle">Q3 2026 – Q2 2027</div>
+          </div>
+          <div class="chart-container" style="height:260px">
+            <canvas id="forecast-chart"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Charts Row 2 -->
+      <div class="charts-grid">
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">Opportunity Score Breakdown</div>
+          </div>
+          <div class="chart-container" style="height:260px">
+            <canvas id="breakdown-chart"></canvas>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">Avg. Score by Industry</div>
+          </div>
+          <div class="chart-container" style="height:260px">
+            <canvas id="industry-chart"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Top Opportunities Table -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">Top Opportunities</div>
+          <a href="opportunities.html" class="btn btn-ghost btn-sm">View All <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="table-wrapper">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th style="width:40px">#</th>
+                <th>Opportunity</th>
+                <th>Score</th>
+                <th>Pipeline Value</th>
+                <th>Confidence</th>
+                <th>Status</th>
+                <th style="width:50px"></th>
+              </tr>
+            </thead>
+            <tbody id="top-opps-body">
+              <tr><td colspan="7" style="text-align:center;padding:40px;color:var(--text-muted)">
+                <i class="fas fa-spinner fa-spin"></i> Loading…
+              </td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/dashboard.js"></script>
+</body>
+</html>

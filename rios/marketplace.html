@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' cdn.jsdelivr.net cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' fonts.googleapis.com cdnjs.cloudflare.com; font-src 'self' fonts.gstatic.com cdnjs.cloudflare.com; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
+  <title>Marketplace — RIOS</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-icon"><i class="fas fa-satellite-dish"></i></div>
+      <div class="logo-text">
+        <div class="logo-name">RIOS</div>
+        <div class="logo-sub">Servixo Intelligence</div>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section-label">INTELLIGENCE</div>
+      <a href="dashboard.html" class="nav-item"><i class="fas fa-th-large"></i><span>Dashboard</span></a>
+      <a href="signals.html" class="nav-item"><i class="fas fa-satellite-dish"></i><span>Signal Library</span></a>
+      <a href="opportunities.html" class="nav-item"><i class="fas fa-crosshairs"></i><span>Opportunity Board</span></a>
+      <div class="nav-section-label">REPORTS</div>
+      <a href="reports.html" class="nav-item"><i class="fas fa-file-alt"></i><span>Reports Center</span></a>
+      <div class="nav-section-label">MARKETPLACE</div>
+      <a href="marketplace.html" class="nav-item active"><i class="fas fa-store"></i><span>Marketplace</span></a>
+      <div class="nav-section-label">SYSTEM</div>
+      <a href="admin.html" class="nav-item"><i class="fas fa-sliders-h"></i><span>Admin Panel</span></a>
+      <a href="profile.html" class="nav-item"><i class="fas fa-user-circle"></i><span>Profile</span></a>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="sidebar-chain">
+        <div class="chain-node"><span class="chain-label">SIG</span><span data-chain="sig" class="chain-val">—</span></div>
+        <span class="chain-arr">▸</span>
+        <div class="chain-node"><span class="chain-label">OPP</span><span data-chain="opp" class="chain-val">—</span></div>
+        <span class="chain-arr">▸</span>
+        <div class="chain-node"><span class="chain-label">₹</span><span data-chain="pipe" class="chain-val">—</span></div>
+      </div>
+      <div class="sidebar-status">
+        <div class="status-dot"></div>
+        <span>Intelligence Feed Active</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Wrapper -->
+  <div class="main-wrapper">
+
+    <!-- Topbar -->
+    <header class="topbar">
+      <button class="sidebar-toggle" id="sidebar-toggle">
+        <i class="fas fa-bars"></i>
+      </button>
+      <div class="topbar-breadcrumb">
+        <span class="topbar-section">RIOS</span>
+        <i class="fas fa-chevron-right" style="font-size:10px"></i>
+        <span>Marketplace</span>
+      </div>
+      <div class="topbar-actions">
+        <button class="topbar-btn" title="Search (Ctrl+K)" onclick="RIOS.openSearch()">
+          <i class="fas fa-search"></i>
+        </button>
+        <button class="topbar-btn" onclick="RIOS.openNotifPanel()">
+          <i class="fas fa-bell"></i>
+          <span class="topbar-btn-badge">3</span>
+        </button>
+        <div class="topbar-user">
+          <div class="topbar-avatar">AM</div>
+          <div class="topbar-user-info">
+            <div class="topbar-user-name">Aarav Mehta</div>
+            <div class="topbar-user-role">Chief Intelligence Officer</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Page Content -->
+    <main class="page-content">
+
+      <!-- Page Header -->
+      <div class="page-header">
+        <div>
+          <div class="page-title"><i class="fas fa-store" style="color:var(--gold);margin-right:12px"></i>Servixo Marketplace</div>
+          <div class="page-subtitle">Intelligence-backed financial models and advisory sprints — matched to your identified opportunities</div>
+        </div>
+        <div class="page-header-actions">
+          <button class="btn btn-outline btn-sm demo-btn" onclick="RIOS.toast('Advisory call booking opened — our team will reach out within 24 hours','success',4000)">
+            <i class="fas fa-phone-alt"></i> Book Advisory Call
+          </button>
+        </div>
+      </div>
+
+      <!-- Category Filter -->
+      <div class="marketplace-filter-row" id="marketplace-filters">
+        <button class="mkt-filter-btn active" data-cat="all">All Products</button>
+        <button class="mkt-filter-btn" data-cat="SaaS Financial Model">Financial Models</button>
+        <button class="mkt-filter-btn" data-cat="Boardroom Advisory Sprint">Advisory Sprints</button>
+      </div>
+
+      <!-- CTA Banner -->
+      <div class="marketplace-banner">
+        <div class="marketplace-banner-icon"><i class="fas fa-satellite-dish"></i></div>
+        <div class="marketplace-banner-body">
+          <div class="marketplace-banner-title">RIOS Intelligence-Matched Products</div>
+          <div class="marketplace-banner-sub">Every product below is matched to a live intelligence signal. Your pipeline score determines your priority recommendation.</div>
+        </div>
+        <button class="btn btn-primary demo-btn" onclick="RIOS.toast('Advisory call booking opened — our team will reach out within 24 hours','success',4000)">
+          <i class="fas fa-phone-alt"></i> Speak to an Advisor
+        </button>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="marketplace-grid" id="marketplace-grid">
+        <div style="text-align:center;padding:60px;color:var(--text-muted);grid-column:1/-1">
+          <i class="fas fa-spinner fa-spin" style="font-size:28px;margin-bottom:12px;display:block"></i>
+          Loading marketplace products…
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+  <script>
+  const Marketplace = {
+    all: [],
+    activeCategory: 'all',
+
+    async init() {
+      this.all = await RIOS.services() || [];
+      this.render();
+      this.bindFilters();
+    },
+
+    bindFilters() {
+      document.querySelectorAll('.mkt-filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.mkt-filter-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          this.activeCategory = btn.dataset.cat;
+          this.render();
+        });
+      });
+    },
+
+    render() {
+      const grid = document.getElementById('marketplace-grid');
+      if (!grid) return;
+
+      const filtered = this.activeCategory === 'all'
+        ? this.all
+        : this.all.filter(s => s.category === this.activeCategory);
+
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1">
+          <div class="empty-icon"><i class="fas fa-store"></i></div>
+          <div class="empty-title">No products found</div>
+          <div class="empty-desc">No products match this category.</div>
+        </div>`;
+        return;
+      }
+
+      const catIcon = { 'SaaS Financial Model': 'table', 'Boardroom Advisory Sprint': 'chess-king' };
+      const catClass = { 'SaaS Financial Model': 'saas', 'Boardroom Advisory Sprint': 'advisory' };
+
+      grid.innerHTML = filtered.map(svc => `
+        <div class="service-card ${catClass[svc.category] || ''}">
+          <div class="service-card-top">
+            <div class="service-category-badge ${catClass[svc.category] || ''}">
+              <i class="fas fa-${catIcon[svc.category] || 'box'}"></i>
+              ${svc.category}
+            </div>
+            <div class="service-industry-tag"><span class="tag">${svc.industry}</span></div>
+          </div>
+          <div class="service-card-body">
+            <div class="service-name">${svc.name}</div>
+            <div class="service-price">${svc.price}</div>
+            <div class="service-desc">${svc.description}</div>
+          </div>
+          <div class="service-outcomes">
+            <div class="service-outcomes-label">Key Outcomes</div>
+            <ul class="service-outcomes-list">
+              ${(svc.outcomes || []).map(o => `
+                <li><i class="fas fa-check-circle"></i><span>${o}</span></li>`).join('')}
+            </ul>
+          </div>
+          <div class="service-delivery-row">
+            <div class="service-delivery-item">
+              <i class="fas fa-truck"></i>
+              <span>${svc.deliveryTimeline}</span>
+            </div>
+            <div class="service-delivery-item">
+              <i class="fas fa-handshake"></i>
+              <span>${svc.engagementType}</span>
+            </div>
+          </div>
+          <div class="service-target-buyer">
+            <i class="fas fa-user-tie"></i>
+            <span>${svc.targetBuyer}</span>
+          </div>
+          ${svc.linkedOpportunity ? `
+          <div class="service-linked-opp">
+            <i class="fas fa-link"></i>
+            <a href="opportunity-detail.html?id=${svc.linkedOpportunity}" class="service-opp-link">
+              Linked to ${svc.linkedOpportunity} <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>` : ''}
+          <div class="service-card-actions">
+            <button class="btn btn-primary demo-btn" style="flex:1;justify-content:center"
+                    onclick="RIOS.toast('Opening purchase flow for ${svc.name.replace(/'/g, '')}…','success')">
+              <i class="fas fa-shopping-cart"></i> Get This Product
+            </button>
+            <button class="btn btn-outline demo-btn" style="flex:1;justify-content:center"
+                    onclick="RIOS.toast('Advisory call booking opened — our team will reach out within 24 hours','success',4000)">
+              <i class="fas fa-phone-alt"></i> Book Call
+            </button>
+          </div>
+        </div>`).join('');
+    }
+  };
+
+  document.addEventListener('DOMContentLoaded', () => Marketplace.init());
+  </script>
+</body>
+</html>
