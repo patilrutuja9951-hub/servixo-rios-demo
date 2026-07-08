@@ -77,26 +77,6 @@ const RIOS = {
   async activity()     { return this.loadJSON('data/activity.json',     'activity'); },
   async relationships(){ return this.loadJSON('data/relationships.json','relationships'); },
 
-  /* ─── Startup Validation ─────────────────────────────── */
-  async validateDatasets() {
-    const required = [
-      { key: 'signals',       path: 'data/signals.json' },
-      { key: 'opportunities', path: 'data/opportunities.json' },
-      { key: 'reports',       path: 'data/reports.json' },
-      { key: 'services',      path: 'data/services.json' },
-      { key: 'users',         path: 'data/users.json' },
-    ];
-    const results = await Promise.all(required.map(async ({ key, path }) => {
-      try {
-        const res = await fetch(path, { method: 'HEAD' });
-        return { key, path, ok: res.ok };
-      } catch {
-        return { key, path, ok: false };
-      }
-    }));
-    return results;
-  },
-
   /* ─── Formatters ─────────────────────────────────────── */
   fmt: {
     currency(val, unit = 'Cr') { return `₹${val} ${unit}`; },
@@ -824,7 +804,6 @@ const RIOS = {
   init() {
     this.initSidebar();
     this.chartDefaults();
-    this.validateDatasets();
     this.initChain();
     this.initNotifBadge();
     document.body.classList.add('fade-in');
